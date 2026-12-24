@@ -1,59 +1,69 @@
 ## Placement (ms)
 condition,p50,p95,max,preemptions,cpu_changes
-idle/floating,15.8,23.4,24.3,42,12
-idle/pinned,15.8,15.9,16.5,24,0
-idle/pinned-cpu4,12.4,12.7,13.5,75,0
-idle/pinned-cpu12,22.5,24.9,28.5,44,0
-busy/floating,23.4,46.3,47.9,516,11
-busy/pinned,24.1,46.8,48.4,635,0
-busy/pinned+reserved,17.2,17.4,19.0,12,0
+idle/floating,15.8,15.9,16.4,27,2
+idle/pinned,15.8,15.9,17.9,24,0
+idle/pinned-cpu4,12.4,12.6,12.9,12,0
+idle/pinned-cpu12,24.3,24.9,25.1,35,0
+busy/floating,27.7,45.5,48.2,670,12
+busy/pinned,23.0,45.7,46.0,672,0
+busy/pinned+reserved,16.8,17.0,19.3,0,0
 
 ## Placement, median per round
-idle/floating [15.8, 15.8, 15.8, 15.7, 15.8]
-idle/pinned [15.8, 15.8, 15.8, 15.8, 15.8]
-idle/pinned-cpu4 [12.4, 12.4, 12.4, 12.4, 12.4]
-idle/pinned-cpu12 [22.5, 22.5, 22.5, 22.5, 24.5]
-busy/floating [15.3, 23.1, 23.8, 30.5, 23.7]
-busy/pinned [31.2, 43.6, 24.0, 23.8, 24.0]
-busy/pinned+reserved [17.0, 17.1, 17.2, 17.2, 17.3]
+idle/floating [15.8, 15.7, 15.8, 15.8, 15.8, 15.8, 15.8, 15.8, 15.7, 15.8]
+idle/pinned [15.8, 15.7, 15.8, 15.8, 15.8, 15.8, 15.8, 15.8, 15.8, 15.7]
+idle/pinned-cpu4 [12.4, 12.4, 12.4, 12.4, 12.4, 12.4, 12.4, 12.4, 12.4, 12.4]
+idle/pinned-cpu12 [23.5, 22.5, 24.9, 24.6, 24.6, 23.9, 24.2, 24.3, 24.4, 23.7]
+busy/floating [29.4, 30.0, 22.3, 31.1, 28.2, 15.5, 15.3, 15.8, 42.6, 39.0]
+busy/pinned [22.0, 22.5, 22.8, 22.3, 22.4, 42.7, 42.7, 32.6, 38.1, 42.7]
+busy/pinned+reserved [16.8, 16.8, 16.8, 16.8, 16.8, 16.8, 16.9, 16.8, 16.9, 16.9]
 
 ## Jitter, median and worst over rounds
-condition,gaps_per_s,lost_pct,lost_worst,p99_us,max_us,cpu_changes
-idle/floating,1690,0.36,0.68,4.6,714,2
-idle/pinned,1597,0.34,0.41,9.9,665,0
-busy/floating,1628,7.01,19.23,3003.7,3047,8
-busy/pinned,1508,22.17,35.08,3004.8,3552,0
-busy/pinned+reserved,2035,0.43,0.79,5.1,530,0
+condition,gaps_per_s,lost_pct,lost_worst,p99_us,p999_us,max_us,cpu_changes
+idle/floating,1762,0.38,0.45,4.1,21.5,541,10
+idle/pinned,1726,0.36,0.37,4.1,17.5,543,0
+busy/floating,1926,4.40,11.94,30.8,3005.5,5005,12
+busy/pinned,1730,11.50,18.34,3003.8,3005.7,3024,0
+busy/pinned+reserved,1926,0.39,0.53,4.6,7.4,91,0
+
+## Latency per operation (us), median over rounds, worst max
+condition,p50,p99,p999,max
+idle/floating,0.398,0.400,0.842,700
+idle/pinned,0.398,0.400,0.638,537
+idle/pinned-cpu4,0.310,0.314,0.855,666
+idle/pinned-cpu12,0.561,0.569,1.280,734
+busy/floating,0.594,0.772,2.653,3007
+busy/pinned,0.595,0.812,2.691,3009
+busy/pinned+reserved,0.433,0.444,1.505,11
 
 ## Migration, us per pass
 target,kib,pass1,pass2,pass10
-Stay (control),16,0.27,0.27,0.27
-SMT sibling,16,0.71,0.28,0.27
-Other P-core,16,4.73,1.11,0.95
-E-core,16,5.49,0.63,0.58
-LP E-core,16,29.92,0.80,0.74
-Stay (control),32,0.56,0.54,0.53
+Stay (control),16,0.28,0.28,0.27
+SMT sibling,16,0.70,0.28,0.27
+Other P-core,16,5.17,1.11,0.95
+E-core,16,5.61,0.63,0.58
+LP E-core,16,37.53,0.80,0.74
+Stay (control),32,0.59,0.54,0.53
 SMT sibling,32,3.01,0.53,0.53
-Other P-core,32,6.56,2.18,1.87
-E-core,32,12.06,3.04,2.42
-LP E-core,32,49.92,4.05,3.04
-Stay (control),48,2.09,1.13,1.10
-SMT sibling,48,3.96,1.16,1.09
-Other P-core,48,17.45,4.58,3.85
-E-core,48,24.18,11.03,11.01
-LP E-core,48,70.79,13.01,12.86
-Stay (control),256,13.42,13.66,13.41
-SMT sibling,256,13.78,13.41,13.41
-Other P-core,256,53.50,26.29,27.36
-E-core,256,70.44,28.36,28.33
-LP E-core,256,384.70,39.18,39.13
-Stay (control),1024,53.71,53.63,53.62
-SMT sibling,1024,54.74,53.62,53.62
-Other P-core,1024,196.15,66.92,53.64
-E-core,1024,248.88,86.44,86.42
-LP E-core,1024,1978.98,156.48,156.45
+Other P-core,32,11.04,1.95,1.87
+E-core,32,12.11,2.83,2.09
+LP E-core,32,77.40,3.69,2.86
+Stay (control),48,2.16,1.12,1.10
+SMT sibling,48,2.99,1.15,1.07
+Other P-core,48,17.41,4.53,3.76
+E-core,48,24.23,11.02,11.01
+LP E-core,48,104.77,12.88,12.86
+Stay (control),256,13.67,14.71,13.41
+SMT sibling,256,13.80,13.41,13.40
+Other P-core,256,70.52,32.85,32.83
+E-core,256,79.20,34.28,32.86
+LP E-core,256,377.85,39.18,39.13
+Stay (control),1024,54.73,54.92,53.62
+SMT sibling,1024,55.05,53.62,53.62
+Other P-core,1024,202.85,67.40,54.58
+E-core,1024,261.76,86.44,86.42
+LP E-core,1024,2402.66,156.48,156.44
 
 ## Thermal: phase, first 3 s GHz, last 15 s GHz, max C, throttle events
-alone,4.89,4.89,83,0
-all CPUs busy,3.31,3.21,103,76933
-alone again,4.79,4.89,100,9809
+alone,4.89,4.89,92,0
+all CPUs busy,3.29,3.22,101,41543
+alone again,4.89,4.89,100,4655

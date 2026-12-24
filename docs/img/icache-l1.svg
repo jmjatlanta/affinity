@@ -29,49 +29,49 @@
 <text x="24.0" y="100.0" font-size="12" text-anchor="start" fill="#666666" font-weight="400" >Core cycles per block</text>
 <line x1="511.3" y1="112.0" x2="511.3" y2="370.0" stroke="#666666" stroke-width="1.5" stroke-dasharray="6 4"/>
 <text x="505.3" y="124.0" font-size="12" text-anchor="end" fill="#666666" font-weight="400" >L1i 64 KiB</text>
-<polyline points="64.0,325.4 175.8,321.0 241.3,316.7 287.7,286.9 323.7,281.5 353.1,276.9 378.0,270.6 399.5,266.1 418.5,264.4 435.5,263.7 450.9,259.9 464.9,263.4 477.8,255.7 489.8,254.4 500.9,253.4 511.3,258.1 530.3,254.3 547.3,187.5 576.8,169.2 623.2,163.6 688.6,163.3 735.0,162.2" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="64.0" cy="325.4" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>One jump per 64 bytes, 4 KiB: 0.86</title></circle>
-<circle cx="175.8" cy="321.0" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>One jump per 64 bytes, 8 KiB: 0.95</title></circle>
-<circle cx="241.3" cy="316.7" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>One jump per 64 bytes, 12 KiB: 1.03</title></circle>
-<circle cx="287.7" cy="286.9" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>One jump per 64 bytes, 16 KiB: 1.61</title></circle>
-<circle cx="323.7" cy="281.5" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>One jump per 64 bytes, 20 KiB: 1.71</title></circle>
-<circle cx="353.1" cy="276.9" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>One jump per 64 bytes, 24 KiB: 1.81</title></circle>
-<circle cx="378.0" cy="270.6" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>One jump per 64 bytes, 28 KiB: 1.93</title></circle>
-<circle cx="399.5" cy="266.1" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>One jump per 64 bytes, 32 KiB: 2.01</title></circle>
-<circle cx="418.5" cy="264.4" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>One jump per 64 bytes, 36 KiB: 2.05</title></circle>
-<circle cx="435.5" cy="263.7" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>One jump per 64 bytes, 40 KiB: 2.06</title></circle>
-<circle cx="450.9" cy="259.9" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>One jump per 64 bytes, 44 KiB: 2.13</title></circle>
-<circle cx="464.9" cy="263.4" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>One jump per 64 bytes, 48 KiB: 2.06</title></circle>
-<circle cx="477.8" cy="255.7" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>One jump per 64 bytes, 52 KiB: 2.21</title></circle>
-<circle cx="489.8" cy="254.4" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>One jump per 64 bytes, 56 KiB: 2.24</title></circle>
-<circle cx="500.9" cy="253.4" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>One jump per 64 bytes, 60 KiB: 2.26</title></circle>
-<circle cx="511.3" cy="258.1" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>One jump per 64 bytes, 64 KiB: 2.17</title></circle>
-<circle cx="530.3" cy="254.3" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>One jump per 64 bytes, 72 KiB: 2.24</title></circle>
-<circle cx="547.3" cy="187.5" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>One jump per 64 bytes, 80 KiB: 3.54</title></circle>
-<circle cx="576.8" cy="169.2" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>One jump per 64 bytes, 96 KiB: 3.89</title></circle>
-<circle cx="623.2" cy="163.6" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>One jump per 64 bytes, 128 KiB: 4.00</title></circle>
-<circle cx="688.6" cy="163.3" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>One jump per 64 bytes, 192 KiB: 4.01</title></circle>
-<circle cx="735.0" cy="162.2" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>One jump per 64 bytes, 256 KiB: 4.03</title></circle>
-<polyline points="64.0,309.5 175.8,313.2 241.3,309.9 287.7,299.7 323.7,286.8 353.1,288.5 378.0,280.9 399.5,279.3 418.5,277.7 435.5,275.6 450.9,278.4 464.9,277.9 477.8,276.6 489.8,276.0 500.9,274.8 511.3,275.2 530.3,272.8 547.3,271.3 576.8,268.7 623.2,265.9 688.6,265.7 735.0,264.7" fill="none" stroke="#f47230" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="64.0" cy="309.5" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Control: one jump per 16 bytes, 4 KiB: 1.17</title></circle>
-<circle cx="175.8" cy="313.2" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Control: one jump per 16 bytes, 8 KiB: 1.10</title></circle>
-<circle cx="241.3" cy="309.9" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Control: one jump per 16 bytes, 12 KiB: 1.17</title></circle>
-<circle cx="287.7" cy="299.7" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Control: one jump per 16 bytes, 16 KiB: 1.36</title></circle>
-<circle cx="323.7" cy="286.8" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Control: one jump per 16 bytes, 20 KiB: 1.61</title></circle>
-<circle cx="353.1" cy="288.5" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Control: one jump per 16 bytes, 24 KiB: 1.58</title></circle>
-<circle cx="378.0" cy="280.9" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Control: one jump per 16 bytes, 28 KiB: 1.73</title></circle>
-<circle cx="399.5" cy="279.3" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Control: one jump per 16 bytes, 32 KiB: 1.76</title></circle>
-<circle cx="418.5" cy="277.7" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Control: one jump per 16 bytes, 36 KiB: 1.79</title></circle>
-<circle cx="435.5" cy="275.6" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Control: one jump per 16 bytes, 40 KiB: 1.83</title></circle>
-<circle cx="450.9" cy="278.4" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Control: one jump per 16 bytes, 44 KiB: 1.78</title></circle>
-<circle cx="464.9" cy="277.9" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Control: one jump per 16 bytes, 48 KiB: 1.78</title></circle>
-<circle cx="477.8" cy="276.6" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Control: one jump per 16 bytes, 52 KiB: 1.81</title></circle>
+<polyline points="64.0,324.5 175.8,323.4 241.3,319.3 287.7,295.9 323.7,279.8 353.1,272.1 378.0,267.8 399.5,265.1 418.5,264.3 435.5,262.6 450.9,259.5 464.9,253.6 477.8,255.5 489.8,258.4 500.9,257.0 511.3,253.4 530.3,255.7 547.3,187.6 576.8,168.8 623.2,164.0 688.6,162.5 735.0,163.6" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="64.0" cy="324.5" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>One jump per 64 bytes, 4 KiB: 0.88</title></circle>
+<circle cx="175.8" cy="323.4" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>One jump per 64 bytes, 8 KiB: 0.90</title></circle>
+<circle cx="241.3" cy="319.3" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>One jump per 64 bytes, 12 KiB: 0.98</title></circle>
+<circle cx="287.7" cy="295.9" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>One jump per 64 bytes, 16 KiB: 1.44</title></circle>
+<circle cx="323.7" cy="279.8" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>One jump per 64 bytes, 20 KiB: 1.75</title></circle>
+<circle cx="353.1" cy="272.1" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>One jump per 64 bytes, 24 KiB: 1.90</title></circle>
+<circle cx="378.0" cy="267.8" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>One jump per 64 bytes, 28 KiB: 1.98</title></circle>
+<circle cx="399.5" cy="265.1" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>One jump per 64 bytes, 32 KiB: 2.03</title></circle>
+<circle cx="418.5" cy="264.3" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>One jump per 64 bytes, 36 KiB: 2.05</title></circle>
+<circle cx="435.5" cy="262.6" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>One jump per 64 bytes, 40 KiB: 2.08</title></circle>
+<circle cx="450.9" cy="259.5" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>One jump per 64 bytes, 44 KiB: 2.14</title></circle>
+<circle cx="464.9" cy="253.6" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>One jump per 64 bytes, 48 KiB: 2.26</title></circle>
+<circle cx="477.8" cy="255.5" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>One jump per 64 bytes, 52 KiB: 2.22</title></circle>
+<circle cx="489.8" cy="258.4" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>One jump per 64 bytes, 56 KiB: 2.16</title></circle>
+<circle cx="500.9" cy="257.0" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>One jump per 64 bytes, 60 KiB: 2.19</title></circle>
+<circle cx="511.3" cy="253.4" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>One jump per 64 bytes, 64 KiB: 2.26</title></circle>
+<circle cx="530.3" cy="255.7" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>One jump per 64 bytes, 72 KiB: 2.22</title></circle>
+<circle cx="547.3" cy="187.6" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>One jump per 64 bytes, 80 KiB: 3.54</title></circle>
+<circle cx="576.8" cy="168.8" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>One jump per 64 bytes, 96 KiB: 3.90</title></circle>
+<circle cx="623.2" cy="164.0" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>One jump per 64 bytes, 128 KiB: 3.99</title></circle>
+<circle cx="688.6" cy="162.5" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>One jump per 64 bytes, 192 KiB: 4.02</title></circle>
+<circle cx="735.0" cy="163.6" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>One jump per 64 bytes, 256 KiB: 4.00</title></circle>
+<polyline points="64.0,304.6 175.8,317.6 241.3,306.5 287.7,302.0 323.7,298.9 353.1,284.2 378.0,281.0 399.5,280.3 418.5,280.8 435.5,279.5 450.9,277.4 464.9,278.1 477.8,277.0 489.8,276.0 500.9,275.5 511.3,275.2 530.3,272.9 547.3,271.1 576.8,268.8 623.2,266.0 688.6,265.6 735.0,264.6" fill="none" stroke="#f47230" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="64.0" cy="304.6" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Control: one jump per 16 bytes, 4 KiB: 1.27</title></circle>
+<circle cx="175.8" cy="317.6" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Control: one jump per 16 bytes, 8 KiB: 1.02</title></circle>
+<circle cx="241.3" cy="306.5" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Control: one jump per 16 bytes, 12 KiB: 1.23</title></circle>
+<circle cx="287.7" cy="302.0" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Control: one jump per 16 bytes, 16 KiB: 1.32</title></circle>
+<circle cx="323.7" cy="298.9" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Control: one jump per 16 bytes, 20 KiB: 1.38</title></circle>
+<circle cx="353.1" cy="284.2" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Control: one jump per 16 bytes, 24 KiB: 1.66</title></circle>
+<circle cx="378.0" cy="281.0" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Control: one jump per 16 bytes, 28 KiB: 1.73</title></circle>
+<circle cx="399.5" cy="280.3" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Control: one jump per 16 bytes, 32 KiB: 1.74</title></circle>
+<circle cx="418.5" cy="280.8" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Control: one jump per 16 bytes, 36 KiB: 1.73</title></circle>
+<circle cx="435.5" cy="279.5" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Control: one jump per 16 bytes, 40 KiB: 1.75</title></circle>
+<circle cx="450.9" cy="277.4" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Control: one jump per 16 bytes, 44 KiB: 1.79</title></circle>
+<circle cx="464.9" cy="278.1" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Control: one jump per 16 bytes, 48 KiB: 1.78</title></circle>
+<circle cx="477.8" cy="277.0" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Control: one jump per 16 bytes, 52 KiB: 1.80</title></circle>
 <circle cx="489.8" cy="276.0" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Control: one jump per 16 bytes, 56 KiB: 1.82</title></circle>
-<circle cx="500.9" cy="274.8" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Control: one jump per 16 bytes, 60 KiB: 1.84</title></circle>
+<circle cx="500.9" cy="275.5" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Control: one jump per 16 bytes, 60 KiB: 1.83</title></circle>
 <circle cx="511.3" cy="275.2" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Control: one jump per 16 bytes, 64 KiB: 1.84</title></circle>
-<circle cx="530.3" cy="272.8" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Control: one jump per 16 bytes, 72 KiB: 1.88</title></circle>
-<circle cx="547.3" cy="271.3" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Control: one jump per 16 bytes, 80 KiB: 1.91</title></circle>
-<circle cx="576.8" cy="268.7" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Control: one jump per 16 bytes, 96 KiB: 1.96</title></circle>
-<circle cx="623.2" cy="265.9" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Control: one jump per 16 bytes, 128 KiB: 2.02</title></circle>
-<circle cx="688.6" cy="265.7" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Control: one jump per 16 bytes, 192 KiB: 2.02</title></circle>
-<circle cx="735.0" cy="264.7" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Control: one jump per 16 bytes, 256 KiB: 2.04</title></circle></svg>
+<circle cx="530.3" cy="272.9" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Control: one jump per 16 bytes, 72 KiB: 1.88</title></circle>
+<circle cx="547.3" cy="271.1" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Control: one jump per 16 bytes, 80 KiB: 1.92</title></circle>
+<circle cx="576.8" cy="268.8" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Control: one jump per 16 bytes, 96 KiB: 1.96</title></circle>
+<circle cx="623.2" cy="266.0" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Control: one jump per 16 bytes, 128 KiB: 2.01</title></circle>
+<circle cx="688.6" cy="265.6" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Control: one jump per 16 bytes, 192 KiB: 2.02</title></circle>
+<circle cx="735.0" cy="264.6" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Control: one jump per 16 bytes, 256 KiB: 2.04</title></circle></svg>

@@ -89,11 +89,14 @@ inline void warm_up(int ms = 100) {
 
 // ---------------------------------------------------------------- statistics
 
-/// Nearest-rank percentile, p in [0,1].
-inline double percentile(std::vector<double> v, double p) {
+/// Nearest-rank percentile of already sorted values, p in [0,1].
+inline double percentile_sorted(const std::vector<double>& v, double p) {
     if (v.empty()) return 0;
-    std::sort(v.begin(), v.end());
     return v[size_t(p * double(v.size() - 1) + 0.5)];
+}
+inline double percentile(std::vector<double> v, double p) {
+    std::sort(v.begin(), v.end());
+    return percentile_sorted(v, p);
 }
 
 // ---------------------------------------------------------------- memory
@@ -175,6 +178,7 @@ int cmd_icache(const Args&);
 int cmd_pingpong(const Args&);
 int cmd_migrate(const Args&);
 int cmd_placement(const Args&);
+int cmd_latency(const Args&);
 int cmd_jitter(const Args&);
 int cmd_thermal(const Args&);
 bool selftest_cache();

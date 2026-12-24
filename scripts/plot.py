@@ -126,7 +126,7 @@ def main():
 
     # ------------------------------------------------------------ L1 data
     sweep(dst / "dcache-l1.svg", "Load latency jumps the moment data stops fitting in L1d",
-          "Random pointer chase, one load per 64-byte line, pinned thread. Median of 21 samples.",
+          "Random pointer chase, one load per 64-byte line, pinned thread. Median.",
           [(n, c, pts(f"dcache-{k}", "chase")) for n, c, k in cores], 256, l1_ticks,
           [0, 5, 10, 15, 20, 25], "Core cycles per load",
           [(32, "E-core L1d 32 KiB", "end"), (48, "P-core L1d 48 KiB", "start")])
@@ -213,8 +213,9 @@ def main():
     place = defaultdict(list)
     for r in read(src / "placement.csv"):
         place[r["condition"]].append((int(r["round"]), int(r["run"]), float(r["ms"])))
+    rounds = 1 + max(rnd for vals in place.values() for rnd, *_ in vals)
     s = Svg(760, 90 + 48 * len(place) + 50, "Fixed work: floating, pinned, and pinned with the core reserved",
-            "Each dot is one run (200 per row, 5 rounds). Tick: median. Log scale, further left is better.")
+            f"Each dot is one run ({max(map(len, place.values()))} per row, {rounds} rounds). Tick: median. Log scale, further left is better.")
     allv = [v for rows_ in place.values() for *_, v in rows_]
     x_hi = max(allv) * 1.05
     ticks = [t for t in (10, 15, 20, 30, 40, 60, 80, 120, 160, 240, 320) if t <= x_hi]
@@ -228,7 +229,7 @@ def main():
         y = 100 + i * 48
         s.text(200, y + 4, name, anchor="end", fill=INK)
         for rnd, run, v in vals:
-            s.dot(xs(v), y - 10 + rnd * 5, BLUE, 3, f"{name}, round {rnd}, run {run}: {v:.1f} ms", 0.55)
+            s.dot(xs(v), y - 10 + rnd * 20 / max(rounds - 1, 1), BLUE, 3, f"{name}, round {rnd}, run {run}: {v:.1f} ms", 0.55)
         m = xs(st.median(v for *_, v in vals))
         s.line(m, y - 18, m, y + 18, INK, 2.5)
     s.save(dst / "placement.svg")
@@ -268,14 +269,24 @@ def main():
     print("\n## Placement, median per round")
     for c, vals in place.items():
         print(c, [round(st.median(v for q, _, v in vals if q == k), 1) for k in sorted({q for q, *_ in vals})])
-    print("\n## Jitter, median and worst over rounds\ncondition,gaps_per_s,lost_pct,lost_worst,p99_us,max_us,cpu_changes")
+    print("\n## Jitter, median and worst over rounds\ncondition,gaps_per_s,lost_pct,lost_worst,p99_us,p999_us,max_us,cpu_changes")
     raw = defaultdict(list)
     for r in read(src / "jitter.csv"):
         raw[r["condition"]].append(r)
     for c, rs in raw.items():
         def f(k): return [float(r[k]) for r in rs]
         print(f"{c},{st.median(f('gaps_per_s')):.0f},{st.median(f('lost_pct')):.2f},{max(f('lost_pct')):.2f},"
-              f"{st.median(f('p99_us')):.1f},{max(f('max_us')):.0f},{sum(f('cpu_changes')):.0f}")
+              f"{st.median(f('p99_us')):.1f},"
+              # Results recorded before the column existed do not have it.
+              f"{format(st.median(f('p999_us')), '.1f') if 'p999_us' in rs[0] else '-'},{max(f('max_us')):.0f},{sum(f('cpu_changes')):.0f}")
+    if (src / "latency.csv").exists():
+        print("\n## Latency per operation (us), median over rounds, worst max\ncondition,p50,p99,p999,max")
+        raw = defaultdict(list)
+        for r in read(src / "latency.csv"):
+            raw[r["condition"]].append(r)
+        for c, rs in raw.items():
+            mid = [st.median(float(r[k]) for r in rs) for k in ("p50_us", "p99_us", "p999_us")]
+            print(c, *(f"{v:.3f}" for v in mid), f"{max(float(r['max_us']) for r in rs):.0f}", sep=",")
     print("\n## Migration, us per pass\ntarget,kib,pass1,pass2,pass10")
     for (t, k, p), v in mig.items():
         if p == 1:

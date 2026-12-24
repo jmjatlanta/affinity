@@ -33,10 +33,11 @@ cat /sys/devices/system/cpu/nohz_full    # expect 2-3
 Plug the laptop in, close other programs, and run these one after the other:
 
 ```bash
-cd ~/Development/cpp/afinity
+cd ~/Development/cpp/affinity
 mkdir -p results/core-ultra-7-165u-isolated
-build/affinity-bench jitter --cpu 2 --seconds 2 > results/core-ultra-7-165u-isolated/jitter.csv
-build/affinity-bench placement --cpu 2 --cpus 4,12 > results/core-ultra-7-165u-isolated/placement.csv
+build/affinity-bench jitter --cpu 2 --seconds 4 > results/core-ultra-7-165u-isolated/jitter.csv
+build/affinity-bench placement --cpu 2 --cpus 4,12 --rounds 10 --runs 20 > results/core-ultra-7-165u-isolated/placement.csv
+build/affinity-bench latency --cpu 2 --cpus 4,12 > results/core-ultra-7-165u-isolated/latency.csv
 ```
 
 Compare `busy/pinned` with the same rows in `results/core-ultra-7-165u/`.

@@ -6,8 +6,8 @@ Every number comes from the test bench in this repository, run on a laptop. A la
 
 **The short version**
 
-- Pinning stops a thread from moving. It does not stop other threads from using its CPU. On a busy machine, a pinned thread lost 22% of its time to other work, against 7% for a thread left to float. Keeping other work off the core cut that to 0.4%, and isolating the core at boot cut it to 0.26%.
-- Isolation's biggest gain was in the worst case: the longest interruption on a busy machine fell from 3.6 ms to 16 µs.
+- Pinning stops a thread from moving. It does not stop other threads from using its CPU. On a busy machine, a pinned thread lost 11.5% of its time to other work, against 4.4% for a thread left to float. Keeping other work off the core cut that to 0.39%, and isolating the core at boot cut it to 0.21%.
+- Isolation's biggest gain was in the worst case: the longest interruption on a busy machine fell from 3.0 ms to 19 µs.
 - Data that outgrows the L1 data cache costs 3 to 7 times more cycles per load, and the change is a cliff, not a slope.
 - Code that outgrows the L1 instruction cache slows down too, but less sharply.
 - A busy hyperthread sibling halves the L1 cache you can use.
@@ -160,7 +160,7 @@ The bench is one C++ program with a subcommand per experiment. A few choices mat
 
 **It asks for huge pages**, so that misses in the address-translation cache (the TLB) aren't mistaken for data-cache misses.
 
-**It interleaves.** Scheduler experiments run in five rounds that cycle through every condition, because a single round shows only one of the placements the scheduler might have chosen.
+**It interleaves.** Scheduler experiments cycle through every condition in rounds, ten for the fixed-work test and five for the others, because a single round shows only one of the placements the scheduler might have chosen. The cache, migration and ping-pong tests also repeat everything in five rounds.
 
 ## When L1 fills up: data
 
@@ -184,7 +184,7 @@ Beyond L1, the rest of the hierarchy appears:
 
 ![Latency from L1 to main memory](img/dcache-full.svg)
 
-The low-power cores have no L3, so they go straight from L2 to memory at 2 MiB: from about 10 ns to about 190 ns. Read the right-hand side for its shape rather than its exact values, since those points varied between runs.
+The low-power cores have no L3, so they go straight from L2 to memory once the data outgrows 2 MiB: from about 10 ns to about 200 ns or more. Read the right-hand side for its shape rather than its exact values, since those points varied between runs.
 
 ## When L1 fills up: instructions
 
@@ -236,13 +236,13 @@ The bench warms a 32 KiB buffer on CPU 0, moves the thread, and times the first 
 |---|---|---|---|
 | Nowhere (control) | 0.6 µs | 0.5 µs | 0.5 µs |
 | SMT sibling | 3.0 µs | 0.5 µs | 0.5 µs |
-| Other P-core | 6.6 µs | 2.2 µs | 1.9 µs |
-| E-core | 12.1 µs | 3.0 µs | 2.4 µs |
-| Low-power E-core | 49.9 µs | 4.1 µs | 3.0 µs |
+| Other P-core | 11.0 µs | 2.0 µs | 1.9 µs |
+| E-core | 12.1 µs | 2.8 µs | 2.1 µs |
+| Low-power E-core | 77.4 µs | 3.7 µs | 2.9 µs |
 
-Two costs are mixed here. The first pass pays to refill the cache. The later passes are still slow because the new core was idle and its clock hasn't ramped up yet, which is why an identical P-core still takes 1.9 µs on the tenth pass.
+Two costs are mixed here. The first pass pays to refill the cache. The later passes are still slow because the new core was idle and its clock hasn't ramped up yet, which is why an identical P-core still takes 1.9 µs on the tenth pass. The first-pass figures are the least repeatable: an earlier run measured 6.6 µs for the other P-core and 50 µs for the low-power core.
 
-Moving is cheap in absolute terms: microseconds for an L1-sized working set. With 1 MiB of data, the first pass costs 196 µs on the other P-core instead of 54 µs, and 2 ms on a low-power core. A move every second is lost in the noise. Thousands per second, or one in the middle of a latency-critical request, are not.
+Moving is cheap in absolute terms: microseconds for an L1-sized working set. With 1 MiB of data, the first pass costs 203 µs on the other P-core instead of 55 µs, and 2.4 ms on a low-power core. A move every second is lost in the noise. Thousands per second, or one in the middle of a latency-critical request, are not.
 
 ## Placing threads that talk to each other
 
@@ -252,14 +252,18 @@ For cooperating threads, *which* CPUs you pick matters as much as pinning them. 
 
 | Pair | Typical round trip |
 |---|---|
-| Hyperthreads of one core | 32 ns |
-| The two P-cores | 67 ns |
-| P-core and E-core | 70–137 ns |
-| Two E-cores | 106–121 ns |
-| P-core and low-power E-core | 182–187 ns |
-| E-core and low-power E-core | about 360 ns |
+| Hyperthreads of one core | 30–31 ns |
+| The two P-cores | 68–69 ns |
+| P-core and E-core | 71–95 ns |
+| Two E-cores in different groups of 4 | 70–90 ns |
+| Two E-cores in the same group | 106–116 ns |
+| P-core and low-power E-core | 177–187 ns |
+| E-core and low-power E-core | 356–358 ns |
+| The two low-power E-cores | 388 ns |
 
-From best to worst is nearly a factor of twelve. Two E-cores that share an L2 are no quicker than two that don't. Some of the spread is noise: one pair (CPUs 2 and 13) measured 360 ns where similar pairs measured about 183.
+Each figure is a pair's median, and the ranges cover all pairs of that kind. From best to worst is nearly a factor of thirteen.
+
+Sharing an L2 didn't help: two E-cores in the same group were *slower* than two in different groups. Don't lean on that ordering, though. An earlier version of the test, which used a single cache line per pair, measured about 110 ns for both. The time depends on which line is used, so the bench now spreads its samples over many. Individual pairs still vary: the middle 80% of samples for the two low-power cores ran from 218 to 429 ns.
 
 There is a tension here. Siblings communicate fastest but halve each other's L1. Put two threads on one core if they exchange small messages constantly, and on separate cores if each has a working set of its own.
 
@@ -271,74 +275,104 @@ Now the main question. The bench runs a fixed piece of work, a 32 KiB pointer ch
 
 | Condition | Median | 95th percentile |
 |---|---|---|
-| Idle, floating | 15.8 ms | 23.4 ms |
+| Idle, floating | 15.8 ms | 15.9 ms |
 | Idle, pinned to P-core | 15.8 ms | 15.9 ms |
-| Idle, pinned to E-core | 12.4 ms | 12.7 ms |
-| Idle, pinned to low-power E-core | 22.5 ms | 24.9 ms |
-| Busy, floating | 23.4 ms | 46.3 ms |
-| Busy, pinned | 24.1 ms | 46.8 ms |
-| **Busy, pinned and reserved** | **17.2 ms** | **17.4 ms** |
+| Idle, pinned to E-core | 12.4 ms | 12.6 ms |
+| Idle, pinned to low-power E-core | 24.3 ms | 24.9 ms |
+| Busy, floating | 27.7 ms | 45.5 ms |
+| Busy, pinned | 23.0 ms | 45.7 ms |
+| **Busy, pinned and reserved** | **16.8 ms** | **17.0 ms** |
 
-**On an idle machine, pinning didn't change the median. It removed the outliers.** In one of the five rounds, the floating thread spent a stretch of runs at about 23.5 ms, matching the speed of a low-power core.
+**On an idle machine, pinning made no difference here.** The scheduler left the floating thread on a fast core. That isn't guaranteed: in an earlier run, one round in five had a stretch at about 23.5 ms, the speed of a low-power core, and the latency test below caught the same thing. Pinning rules that out.
 
-**On a busy machine, pinning alone bought nothing.** Reserving the core is what helped. The remaining gap to the idle result, 17.2 against 15.8 ms, fits the lower clock when the whole chip is working.
+**On a busy machine, pinning alone didn't fix anything.** The pinned median was lower this time, but an earlier run had the two about level, and the slow runs were equally slow. From round to round, the floating median ranged from 15 to 43 ms and the pinned one from 22 to 43 ms. Reserving the core is what helped: every round came in at 16.8 or 16.9 ms. The remaining gap to the idle result fits the lower clock when the whole chip is working.
 
 A second experiment shows why. A thread spins reading the clock and records every gap longer than a microsecond, that is, every time something else had the CPU:
 
 | Condition | Time lost (median) | Time lost (worst round) | Longest gap |
 |---|---|---|---|
-| Idle, floating | 0.36% | 0.68% | 0.7 ms |
-| Idle, pinned | 0.34% | 0.41% | 0.7 ms |
-| Busy, floating | 7.0% | 19% | 3.0 ms |
-| Busy, pinned | **22%** | **35%** | 3.6 ms |
-| Busy, pinned and reserved | 0.43% | 0.79% | 0.5 ms |
+| Idle, floating | 0.38% | 0.45% | 0.54 ms |
+| Idle, pinned | 0.36% | 0.37% | 0.54 ms |
+| Busy, floating | 4.4% | 12% | 5.0 ms |
+| Busy, pinned | **11.5%** | **18%** | 3.0 ms |
+| Busy, pinned and reserved | 0.39% | 0.53% | 0.09 ms |
 
-On a busy machine, the pinned thread did *worse* than the floating one. When a background thread lands on its CPU, a floating thread can escape to another, and a pinned one has to share. The gaps cluster at 3 ms, which looks like the scheduler handing out whole time slices.
+On a busy machine, the pinned thread lost *more* time than the floating one. When a background thread lands on its CPU, a floating thread can escape to another, and a pinned one has to share. The gaps cluster at 3 ms, which looks like the scheduler handing out whole time slices. The exact percentages depend on where the background threads land: an earlier run measured 22% pinned and 7% floating.
 
-Even the best rows show about 1,600 to 2,000 short interruptions per second. This kernel's timer ticks 1,000 times per second, which would account for a good part of them. That is what `nohz_full` is meant to reduce.
+Even the best rows show about 1,700 to 1,900 short interruptions per second. This kernel's timer ticks 1,000 times per second, which would account for a good part of them. That is what `nohz_full` is meant to reduce.
+
+### What one operation sees
+
+Totals hide the rare bad case, so a third experiment times every operation separately. One operation is 384 dependent loads from L1, and each condition gets 1.6 million of them in each of five rounds. Percentiles are the median over rounds; the maximum is the worst of all rounds.
+
+| Condition | P50 | P99 | P99.9 | Max |
+|---|---|---|---|---|
+| Idle, floating | 0.398 µs | 0.400 µs | 0.842 µs | 700 µs |
+| Idle, pinned | 0.398 µs | 0.400 µs | 0.638 µs | 537 µs |
+| Busy, floating | 0.594 µs | 0.772 µs | 2.653 µs | 3,007 µs |
+| Busy, pinned | 0.595 µs | 0.812 µs | 2.691 µs | 3,009 µs |
+| **Busy, pinned and reserved** | **0.433 µs** | **0.444 µs** | **1.505 µs** | **11 µs** |
+
+**Pinning alone didn't improve the busy case at any percentile.** Reserving the core did, at all of them.
+
+**Even P99.9 misses the worst problem.** The pinned thread on a busy machine was preempted 51 to 171 times per round, roughly once in 10,000 operations or less. Those 3 ms waits, thousands of times longer than the operation itself, show up only in the maximum.
+
+In one of the five idle rounds, the floating thread's median was 0.559 µs instead of 0.398. That is the speed of a low-power core (0.561 µs when pinned there), and it is the risk that pinning removes.
 
 ## What isolation adds
 
-For this section the laptop was rebooted with the boot parameters shown earlier, which isolate CPUs 2 and 3, and the same two experiments were run again. "Isolated" is a thread pinned to CPU 2 on that boot. The busy load starts one thread per CPU it may use, and it may no longer use CPUs 2 and 3, so it is 12 threads instead of 14.
+For this section the laptop was rebooted with the boot parameters shown earlier, which isolate CPUs 2 and 3, and the same three experiments were run again. "Isolated" is a thread pinned to CPU 2 on that boot. The busy load starts one thread per CPU it may use, and it may no longer use CPUs 2 and 3, so it is 12 threads instead of 14.
 
 Interruptions seen by the spinning thread:
 
 | Condition | Gaps per second | Time lost (median) | Time lost (worst round) | Longest gap |
 |---|---|---|---|---|
-| Idle, pinned, stock kernel | 1,597 | 0.34% | 0.41% | 665 µs |
-| **Idle, isolated** | 1,333 | 0.35% | 0.37% | **26 µs** |
-| Busy, pinned, stock kernel | 1,508 | 22% | 35% | 3,552 µs |
-| Busy, pinned and reserved, stock kernel | 2,035 | 0.43% | 0.79% | 530 µs |
-| **Busy, isolated** | 1,235 | **0.26%** | **0.28%** | **16 µs** |
+| Idle, pinned, stock kernel | 1,726 | 0.36% | 0.37% | 543 µs |
+| **Idle, isolated** | 1,272 | 0.35% | 0.37% | **29 µs** |
+| Busy, pinned, stock kernel | 1,730 | 11.5% | 18% | 3,024 µs |
+| Busy, pinned and reserved, stock kernel | 1,926 | 0.39% | 0.53% | 91 µs |
+| **Busy, isolated** | 973 | **0.21%** | **0.22%** | **19 µs** |
 
 Time for the fixed piece of work:
 
 | Condition | Median | 95th percentile | Times preempted, 200 runs |
 |---|---|---|---|
-| Busy, pinned, stock kernel | 24.1 ms | 46.8 ms | 635 |
-| Busy, pinned and reserved, stock kernel | 17.2 ms | 17.4 ms | 12 |
-| **Busy, isolated** | **17.0 ms** | **17.1 ms** | **0** |
+| Busy, pinned, stock kernel | 23.0 ms | 45.7 ms | 672 |
+| Busy, pinned and reserved, stock kernel | 16.8 ms | 17.0 ms | 0 |
+| **Busy, isolated** | **16.6 ms** | **16.7 ms** | **0** |
+
+Time for one operation:
+
+| Condition | P50 | P99 | P99.9 | Max |
+|---|---|---|---|---|
+| Idle, pinned, stock kernel | 0.398 µs | 0.400 µs | 0.638 µs | 537 µs |
+| **Idle, isolated** | 0.398 µs | 0.400 µs | **0.403 µs** | **5 µs** |
+| Busy, pinned, stock kernel | 0.595 µs | 0.812 µs | 2.691 µs | 3,009 µs |
+| Busy, pinned and reserved, stock kernel | 0.433 µs | 0.444 µs | 1.505 µs | 11 µs |
+| **Busy, isolated** | **0.424 µs** | **0.434 µs** | **0.516 µs** | **8 µs** |
 
 **For throughput, isolation did about what reserving the core did.** The difference is that nobody had to cooperate. The "reserved" rows work only because the bench keeps its own load away. With isolation, ordinary programs stay off the core by default.
 
-**The gain is in the worst case.** The longest gap fell from hundreds of microseconds, or milliseconds, to 26 µs or less.
+**The gain is in the tail.** At P50 and P99, isolation was about level with a reserved core. At P99.9 it was nearly three times better on a busy machine. The longest gap fell to 29 µs or less, from about 540 µs idle and 3 ms busy on the stock kernel. A reserved core without isolation did well this time, at 91 µs, but an earlier run saw a gap of 530 µs under the same condition.
 
-**On an idle machine, the total time lost didn't change.** That was a surprise, because the timer tick really did stop: CPU 2 took 30 timer interrupts during the whole jitter test, while CPU 0 took 68,746. So what were the 1,300 gaps per second that remained?
+**On an idle machine, the total time lost didn't change.** That was a surprise, because the timer tick really did stop: CPU 2 took 38 timer interrupts during the whole jitter test, while CPU 0 took 106,475. So what were the 1,300 gaps per second that remained?
 
-They were heat management. In a separate run that sampled `/proc/interrupts` every second, CPU 2 received about 1,300 *thermal event* interrupts per second while the pinned thread spun on an idle machine, and 1,000 to 1,200 on a busy one. The thread's gaps matched: about 1,340 and 1,100 per second. The kernel's throttle counters rose along with them. No boot parameter used here stops those interrupts. The rate also depends on conditions: on the stock kernel, the [45-second thermal test](#why-a-laptop-is-a-bad-place-to-do-this) logged no throttle events while its thread ran alone.
+They were heat management. In a separate, earlier run that sampled `/proc/interrupts` every second, CPU 2 received about 1,300 *thermal event* interrupts per second while the pinned thread spun on an idle machine, and 1,000 to 1,200 on a busy one. The thread's gaps matched: about 1,340 and 1,100 per second. The kernel's throttle counters rose along with them. No boot parameter used here stops those interrupts. The rate also depends on conditions: on the stock kernel, the [thermal test](#why-a-laptop-is-a-bad-place-to-do-this) logged no throttle events while its thread ran alone.
 
-Comparing two boots has risks, so CPU 0, on the P-core that wasn't isolated, was tested on the same boot as a control. It behaved like the stock kernel: pinned on a busy machine, it lost 18% of its time, with gaps up to 4.0 ms. On an idle machine it saw about 900 more gaps per second than the isolated CPU, close to the 1,000 per second that the tick would add.
+Comparing two boots has risks, so CPU 0, on the P-core that wasn't isolated, was tested on the same boot as a control. It behaved like the stock kernel: pinned on a busy machine, it lost 23% of its time, with gaps up to 5.0 ms. On an idle machine it saw about 900 more gaps per second than the isolated CPU, close to the 1,000 per second that the tick would add.
 
 Two more things to know:
 
 - **`irqaffinity` is only a default.** After the reboot, some device interrupts were still assigned to the isolated CPUs. Check with `grep . /proc/irq/*/effective_affinity_list`, and look up the names in `/proc/interrupts`. On this laptop they were:
 
-  | Interrupt | Device | Assigned to | During the jitter test |
-  |---|---|---|---|
-  | `iwlwifi:queue_3` | Wi-Fi | CPU 2 | 1 |
-  | `iwlwifi:queue_4` | Wi-Fi | CPU 3 | 70 |
-  | `nvme0q3` | SSD | CPU 2 | none |
-  | `nvme0q4` | SSD | CPU 3 | none |
+  | Interrupt | Device | Assigned to |
+  |---|---|---|
+  | `iwlwifi:queue_3` | Wi-Fi | CPU 2 |
+  | `iwlwifi:queue_4` | Wi-Fi | CPU 3 |
+  | `nvme0q3` | SSD | CPU 2 |
+  | `nvme0q4` | SSD | CPU 3 |
+
+  They were quiet during the jitter test, with at most five interrupts each on the isolated CPUs. An earlier run saw 70 from `iwlwifi:queue_4`.
 
   Each Wi-Fi queue also has a kernel thread on the same CPU, with a name starting `irq/197-iwlwifi` or `irq/198-iwlwifi` here. The numbers can differ on another machine.
 
@@ -346,21 +380,21 @@ Two more things to know:
 
 ## Why a laptop is a bad place to do this
 
-The bench pins a thread to CPU 0 and records its clock for 45 seconds alone, 45 seconds with every other CPU busy, and 45 seconds alone again:
+The bench pins a thread to CPU 0 and records its clock for 25 seconds alone, 25 seconds with every other CPU busy, and 25 seconds alone again:
 
 ![Clock and temperature over time](img/thermal.svg)
 
 | Phase | Clock at the end | Peak temperature | Throttle events logged |
 |---|---|---|---|
-| Alone | 4.89 GHz | 83 °C | 0 |
-| All CPUs busy | 3.21 GHz | 103 °C | about 77,000 |
-| Alone again | 4.89 GHz | 100 °C | about 10,000 |
+| Alone | 4.89 GHz | 92 °C | 0 |
+| All CPUs busy | 3.22 GHz | 101 °C | about 42,000 |
+| Alone again | 4.89 GHz | 100 °C | about 4,700 |
 
 The pinned thread did nothing different, yet it lost **34% of its speed** because of work on *other* cores. The chip passed 100 °C within the first half-second sample. Not all of the drop is necessarily heat, since chips also lower their top clock as more cores wake up, but the kernel's throttle counter leaves no doubt that heat was involved.
 
 Affinity can't protect you from this. Every core shares one power budget and one small cooler. The specific problems are:
 
-- **Heat throttling.** Speed depends on what ran a minute ago. The third phase was still logging throttle events after the load had stopped, and the package was still at 86 °C 45 seconds later. Test B can look slower than test A only because it ran second.
+- **Heat throttling.** Speed depends on what ran a minute ago. The third phase was still logging throttle events after the load had stopped, and the package was still at 89 °C 25 seconds later. Test B can look slower than test A only because it ran second.
 - **Aggressive power management.** Idle cores drop to 400 MHz and need time to speed up, as the migration test showed. Battery power and power profiles change the results again.
 - **Turbo.** The advertised 4.9 GHz is a best case for lightly loaded chips, not a constant.
 - **Hybrid cores.** An unpinned benchmark may be timing any of three different processors.
@@ -373,7 +407,7 @@ If a laptop is what you have:
 
 1. Plug it in, close everything, and raise it off the desk.
 2. Pin the benchmark, and state which kind of core it used.
-3. Let it cool to the same temperature before each test. `scripts/run_all.sh` waits for 55 °C, or 30 seconds at most.
+3. Let it cool to the same temperature before each test. `scripts/run_all.sh` waits for 55 °C, but for no more than 25 seconds in total over the whole suite, so later tests start warmer.
 4. Interleave the variants you're comparing instead of running all of A and then all of B.
 5. Report cycles as well as time, and medians and percentiles instead of averages.
 6. Watch `/sys/devices/system/cpu/cpu*/thermal_throttle/package_throttle_count`. If it rises during a run, the timings are suspect.
@@ -391,7 +425,7 @@ If you remember one thing: **affinity controls where your thread may run, and is
 
 ## Limits of these results
 
-- One laptop, one kernel version (7.0.0-48-generic), and one full run of the suite, plus one run of the two scheduler experiments with isolated CPUs. Expect different figures elsewhere, and some variation on the same machine.
+- One laptop, one kernel version (7.0.0-48-generic), and one full run of the suite, plus one run of the three scheduler experiments with isolated CPUs. Expect different figures elsewhere, and some variation on the same machine. Where the text mentions an earlier run, that was the same laptop with an earlier version of the bench.
 - No hardware performance counters. Cache misses are inferred from timing, not counted. With access, `perf stat -e L1-dcache-load-misses,L1-icache-load-misses` would check it directly.
 - `isolcpus`, `nohz_full` and `irqaffinity` were tested together, so their effects can't be fully separated. The stock and isolated results come from different boots. Cpuset partitions are described but not measured.
 - The workloads are synthetic. Pointer chasing and generated NOPs show the limits of the hardware, not what a typical program will experience.

@@ -13,7 +13,7 @@ Needs x86-64 Linux, CMake 3.16+ and a C++20 compiler. Python 3 draws the charts,
 ```bash
 cmake -S . -B build && cmake --build build
 ctest --test-dir build                              # check the bench itself
-scripts/run_all.sh                                  # about 6 minutes, writes results/latest
+scripts/run_all.sh                                  # just under 10 minutes, writes results/latest
 python3 scripts/plot.py results/latest docs/img     # overwrites the article's charts
 ```
 
@@ -36,6 +36,7 @@ P=0 SIBLING=1 P2=2 P2_CPUS=2-3 E=4 LP=5 scripts/run_all.sh
 | `pingpong` | How long does a cache line take to travel between two CPUs and back? |
 | `migrate` | What do the first passes cost after moving to another CPU? |
 | `placement` | Does fixed work finish sooner floating, pinned, or pinned to a reserved core? |
+| `latency` | How long does one operation (384 dependent loads from L1) take under the same conditions: P50, P99, P99.9 and max? |
 | `jitter` | How often, and for how long, is a spinning thread interrupted? |
 | `thermal` | What happens to a pinned core's clock when the others get busy? |
 

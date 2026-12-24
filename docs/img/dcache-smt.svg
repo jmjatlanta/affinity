@@ -33,7 +33,7 @@
 <text x="347.1" y="124.0" font-size="12" text-anchor="end" fill="#666666" font-weight="400" >Half: 24 KiB</text>
 <line x1="464.9" y1="112.0" x2="464.9" y2="370.0" stroke="#666666" stroke-width="1.5" stroke-dasharray="6 4"/>
 <text x="470.9" y="124.0" font-size="12" text-anchor="start" fill="#666666" font-weight="400" >L1d 48 KiB</text>
-<polyline points="64.0,318.5 175.8,318.5 241.3,318.5 287.7,318.5 323.7,318.5 353.1,318.5 378.0,318.5 399.5,318.5 418.5,318.5 435.5,318.5 450.9,318.5 464.9,318.4 477.8,205.9 489.8,205.8 500.9,205.7 511.3,205.5 530.3,205.5 547.3,205.7 576.8,205.5 623.2,205.6 688.6,205.4 735.0,205.5" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="64.0,318.5 175.8,318.5 241.3,318.5 287.7,318.5 323.7,318.5 353.1,318.5 378.0,318.5 399.5,318.5 418.5,318.5 435.5,318.5 450.9,318.5 464.9,318.4 477.8,206.6 489.8,205.8 500.9,205.9 511.3,205.5 530.3,205.6 547.3,205.7 576.8,205.4 623.2,205.6 688.6,205.5 735.0,205.5" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="64.0" cy="318.5" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Sibling and other cores idle, 4 KiB: 4.99</title></circle>
 <circle cx="175.8" cy="318.5" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Sibling and other cores idle, 8 KiB: 4.99</title></circle>
 <circle cx="241.3" cy="318.5" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Sibling and other cores idle, 12 KiB: 4.99</title></circle>
@@ -46,59 +46,59 @@
 <circle cx="435.5" cy="318.5" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Sibling and other cores idle, 40 KiB: 4.99</title></circle>
 <circle cx="450.9" cy="318.5" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Sibling and other cores idle, 44 KiB: 4.99</title></circle>
 <circle cx="464.9" cy="318.4" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Sibling and other cores idle, 48 KiB: 5.00</title></circle>
-<circle cx="477.8" cy="205.9" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Sibling and other cores idle, 52 KiB: 15.90</title></circle>
+<circle cx="477.8" cy="206.6" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Sibling and other cores idle, 52 KiB: 15.83</title></circle>
 <circle cx="489.8" cy="205.8" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Sibling and other cores idle, 56 KiB: 15.91</title></circle>
-<circle cx="500.9" cy="205.7" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Sibling and other cores idle, 60 KiB: 15.92</title></circle>
+<circle cx="500.9" cy="205.9" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Sibling and other cores idle, 60 KiB: 15.90</title></circle>
 <circle cx="511.3" cy="205.5" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Sibling and other cores idle, 64 KiB: 15.94</title></circle>
-<circle cx="530.3" cy="205.5" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Sibling and other cores idle, 72 KiB: 15.94</title></circle>
+<circle cx="530.3" cy="205.6" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Sibling and other cores idle, 72 KiB: 15.93</title></circle>
 <circle cx="547.3" cy="205.7" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Sibling and other cores idle, 80 KiB: 15.92</title></circle>
-<circle cx="576.8" cy="205.5" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Sibling and other cores idle, 96 KiB: 15.94</title></circle>
+<circle cx="576.8" cy="205.4" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Sibling and other cores idle, 96 KiB: 15.95</title></circle>
 <circle cx="623.2" cy="205.6" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Sibling and other cores idle, 128 KiB: 15.93</title></circle>
-<circle cx="688.6" cy="205.4" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Sibling and other cores idle, 192 KiB: 15.95</title></circle>
+<circle cx="688.6" cy="205.5" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Sibling and other cores idle, 192 KiB: 15.94</title></circle>
 <circle cx="735.0" cy="205.5" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Sibling and other cores idle, 256 KiB: 15.94</title></circle>
-<polyline points="64.0,318.6 175.8,318.4 241.3,318.6 287.7,318.6 323.7,318.6 353.1,316.2 378.0,236.5 399.5,206.1 418.5,205.8 435.5,205.5 450.9,205.5 464.9,205.5 477.8,205.5 489.8,205.6 500.9,205.5 511.3,205.6 530.3,205.6 547.3,205.8 576.8,205.5 623.2,205.7 688.6,205.5 735.0,205.6" fill="none" stroke="#f47230" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="64.0,318.6 175.8,318.6 241.3,318.6 287.7,318.6 323.7,318.6 353.1,316.5 378.0,236.4 399.5,206.1 418.5,205.9 435.5,205.6 450.9,205.6 464.9,205.5 477.8,205.6 489.8,205.6 500.9,205.6 511.3,205.5 530.3,205.6 547.3,205.6 576.8,205.5 623.2,205.8 688.6,205.5 735.0,205.6" fill="none" stroke="#f47230" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="64.0" cy="318.6" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Same load on SMT sibling, 4 KiB: 4.98</title></circle>
-<circle cx="175.8" cy="318.4" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Same load on SMT sibling, 8 KiB: 5.00</title></circle>
+<circle cx="175.8" cy="318.6" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Same load on SMT sibling, 8 KiB: 4.98</title></circle>
 <circle cx="241.3" cy="318.6" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Same load on SMT sibling, 12 KiB: 4.98</title></circle>
 <circle cx="287.7" cy="318.6" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Same load on SMT sibling, 16 KiB: 4.98</title></circle>
 <circle cx="323.7" cy="318.6" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Same load on SMT sibling, 20 KiB: 4.98</title></circle>
-<circle cx="353.1" cy="316.2" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Same load on SMT sibling, 24 KiB: 5.22</title></circle>
-<circle cx="378.0" cy="236.5" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Same load on SMT sibling, 28 KiB: 12.94</title></circle>
-<circle cx="399.5" cy="206.1" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Same load on SMT sibling, 32 KiB: 15.88</title></circle>
-<circle cx="418.5" cy="205.8" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Same load on SMT sibling, 36 KiB: 15.91</title></circle>
-<circle cx="435.5" cy="205.5" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Same load on SMT sibling, 40 KiB: 15.94</title></circle>
-<circle cx="450.9" cy="205.5" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Same load on SMT sibling, 44 KiB: 15.94</title></circle>
+<circle cx="353.1" cy="316.5" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Same load on SMT sibling, 24 KiB: 5.18</title></circle>
+<circle cx="378.0" cy="236.4" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Same load on SMT sibling, 28 KiB: 12.95</title></circle>
+<circle cx="399.5" cy="206.1" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Same load on SMT sibling, 32 KiB: 15.89</title></circle>
+<circle cx="418.5" cy="205.9" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Same load on SMT sibling, 36 KiB: 15.90</title></circle>
+<circle cx="435.5" cy="205.6" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Same load on SMT sibling, 40 KiB: 15.93</title></circle>
+<circle cx="450.9" cy="205.6" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Same load on SMT sibling, 44 KiB: 15.93</title></circle>
 <circle cx="464.9" cy="205.5" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Same load on SMT sibling, 48 KiB: 15.94</title></circle>
-<circle cx="477.8" cy="205.5" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Same load on SMT sibling, 52 KiB: 15.94</title></circle>
+<circle cx="477.8" cy="205.6" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Same load on SMT sibling, 52 KiB: 15.93</title></circle>
 <circle cx="489.8" cy="205.6" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Same load on SMT sibling, 56 KiB: 15.93</title></circle>
-<circle cx="500.9" cy="205.5" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Same load on SMT sibling, 60 KiB: 15.94</title></circle>
-<circle cx="511.3" cy="205.6" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Same load on SMT sibling, 64 KiB: 15.93</title></circle>
+<circle cx="500.9" cy="205.6" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Same load on SMT sibling, 60 KiB: 15.93</title></circle>
+<circle cx="511.3" cy="205.5" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Same load on SMT sibling, 64 KiB: 15.94</title></circle>
 <circle cx="530.3" cy="205.6" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Same load on SMT sibling, 72 KiB: 15.93</title></circle>
-<circle cx="547.3" cy="205.8" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Same load on SMT sibling, 80 KiB: 15.92</title></circle>
+<circle cx="547.3" cy="205.6" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Same load on SMT sibling, 80 KiB: 15.93</title></circle>
 <circle cx="576.8" cy="205.5" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Same load on SMT sibling, 96 KiB: 15.94</title></circle>
-<circle cx="623.2" cy="205.7" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Same load on SMT sibling, 128 KiB: 15.92</title></circle>
+<circle cx="623.2" cy="205.8" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Same load on SMT sibling, 128 KiB: 15.91</title></circle>
 <circle cx="688.6" cy="205.5" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Same load on SMT sibling, 192 KiB: 15.94</title></circle>
 <circle cx="735.0" cy="205.6" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Same load on SMT sibling, 256 KiB: 15.93</title></circle>
-<polyline points="64.0,318.5 175.8,318.5 241.3,318.6 287.7,318.6 323.7,318.5 353.1,318.5 378.0,318.5 399.5,318.5 418.5,318.6 435.5,318.5 450.9,318.5 464.9,318.4 477.8,206.5 489.8,205.8 500.9,205.8 511.3,205.4 530.3,205.6 547.3,205.8 576.8,205.4 623.2,205.6 688.6,205.4 735.0,205.5" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="64.0,318.5 175.8,318.5 241.3,318.6 287.7,318.5 323.7,318.5 353.1,318.5 378.0,318.5 399.5,318.5 418.5,318.5 435.5,318.5 450.9,318.5 464.9,318.5 477.8,206.6 489.8,205.7 500.9,205.9 511.3,205.5 530.3,205.6 547.3,205.7 576.8,205.5 623.2,205.7 688.6,205.5 735.0,205.5" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="64.0" cy="318.5" r="4" fill="#00b894" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Same load on other P-core, 4 KiB: 4.99</title></circle>
 <circle cx="175.8" cy="318.5" r="4" fill="#00b894" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Same load on other P-core, 8 KiB: 4.99</title></circle>
-<circle cx="241.3" cy="318.6" r="4" fill="#00b894" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Same load on other P-core, 12 KiB: 4.98</title></circle>
-<circle cx="287.7" cy="318.6" r="4" fill="#00b894" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Same load on other P-core, 16 KiB: 4.98</title></circle>
+<circle cx="241.3" cy="318.6" r="4" fill="#00b894" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Same load on other P-core, 12 KiB: 4.99</title></circle>
+<circle cx="287.7" cy="318.5" r="4" fill="#00b894" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Same load on other P-core, 16 KiB: 4.99</title></circle>
 <circle cx="323.7" cy="318.5" r="4" fill="#00b894" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Same load on other P-core, 20 KiB: 4.99</title></circle>
 <circle cx="353.1" cy="318.5" r="4" fill="#00b894" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Same load on other P-core, 24 KiB: 4.99</title></circle>
 <circle cx="378.0" cy="318.5" r="4" fill="#00b894" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Same load on other P-core, 28 KiB: 4.99</title></circle>
 <circle cx="399.5" cy="318.5" r="4" fill="#00b894" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Same load on other P-core, 32 KiB: 4.99</title></circle>
-<circle cx="418.5" cy="318.6" r="4" fill="#00b894" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Same load on other P-core, 36 KiB: 4.99</title></circle>
+<circle cx="418.5" cy="318.5" r="4" fill="#00b894" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Same load on other P-core, 36 KiB: 4.99</title></circle>
 <circle cx="435.5" cy="318.5" r="4" fill="#00b894" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Same load on other P-core, 40 KiB: 4.99</title></circle>
 <circle cx="450.9" cy="318.5" r="4" fill="#00b894" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Same load on other P-core, 44 KiB: 4.99</title></circle>
-<circle cx="464.9" cy="318.4" r="4" fill="#00b894" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Same load on other P-core, 48 KiB: 5.00</title></circle>
-<circle cx="477.8" cy="206.5" r="4" fill="#00b894" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Same load on other P-core, 52 KiB: 15.84</title></circle>
-<circle cx="489.8" cy="205.8" r="4" fill="#00b894" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Same load on other P-core, 56 KiB: 15.91</title></circle>
-<circle cx="500.9" cy="205.8" r="4" fill="#00b894" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Same load on other P-core, 60 KiB: 15.91</title></circle>
-<circle cx="511.3" cy="205.4" r="4" fill="#00b894" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Same load on other P-core, 64 KiB: 15.95</title></circle>
+<circle cx="464.9" cy="318.5" r="4" fill="#00b894" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Same load on other P-core, 48 KiB: 4.99</title></circle>
+<circle cx="477.8" cy="206.6" r="4" fill="#00b894" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Same load on other P-core, 52 KiB: 15.83</title></circle>
+<circle cx="489.8" cy="205.7" r="4" fill="#00b894" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Same load on other P-core, 56 KiB: 15.92</title></circle>
+<circle cx="500.9" cy="205.9" r="4" fill="#00b894" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Same load on other P-core, 60 KiB: 15.90</title></circle>
+<circle cx="511.3" cy="205.5" r="4" fill="#00b894" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Same load on other P-core, 64 KiB: 15.94</title></circle>
 <circle cx="530.3" cy="205.6" r="4" fill="#00b894" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Same load on other P-core, 72 KiB: 15.93</title></circle>
-<circle cx="547.3" cy="205.8" r="4" fill="#00b894" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Same load on other P-core, 80 KiB: 15.91</title></circle>
-<circle cx="576.8" cy="205.4" r="4" fill="#00b894" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Same load on other P-core, 96 KiB: 15.95</title></circle>
-<circle cx="623.2" cy="205.6" r="4" fill="#00b894" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Same load on other P-core, 128 KiB: 15.93</title></circle>
-<circle cx="688.6" cy="205.4" r="4" fill="#00b894" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Same load on other P-core, 192 KiB: 15.95</title></circle>
+<circle cx="547.3" cy="205.7" r="4" fill="#00b894" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Same load on other P-core, 80 KiB: 15.92</title></circle>
+<circle cx="576.8" cy="205.5" r="4" fill="#00b894" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Same load on other P-core, 96 KiB: 15.94</title></circle>
+<circle cx="623.2" cy="205.7" r="4" fill="#00b894" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Same load on other P-core, 128 KiB: 15.92</title></circle>
+<circle cx="688.6" cy="205.5" r="4" fill="#00b894" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Same load on other P-core, 192 KiB: 15.94</title></circle>
 <circle cx="735.0" cy="205.5" r="4" fill="#00b894" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>Same load on other P-core, 256 KiB: 15.94</title></circle></svg>

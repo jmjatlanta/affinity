@@ -1,6 +1,8 @@
 // L1 data-cache and instruction-cache capacity sweeps.
 #include <cstring>
 #include <functional>
+#include <iterator>
+#include <map>
 
 #include "common.hpp"
 
@@ -9,19 +11,20 @@ static const size_t kSizesKiB[] = {4,   8,   12,  16,  20,  24,   28,   32,   36
                                    384, 512, 768, 1024, 1536, 2048, 3072, 4096, 6144, 8192,
                                    12288, 16384, 24576, 32768, 65536};
 
-struct Point { double ns, cycles, ns_p10, ns_p90, ghz; };
+/// Samples of one point, collected over all rounds.
+struct Samples { std::vector<double> ns, cyc, clk; };
 
-/// Time `body(passes)`, which performs passes*ops operations, `samples` times.
+/// Time `body(passes)`, which performs passes*ops operations, `samples` times,
+/// and add the results to `out`.
 /// The caller must already have warmed the caches with the full working set.
 /// The clock is measured immediately before and after each sample so that ns can
 /// be converted to core cycles even while the laptop changes frequency.
-static Point measure(const std::function<void(uint64_t)>& body, uint64_t ops, int samples) {
+static void measure(const std::function<void(uint64_t)>& body, uint64_t ops, int samples, Samples& out) {
     body(1);
     uint64_t t0 = now_ns();
     body(1);
     const uint64_t one = std::max<uint64_t>(1, now_ns() - t0);
     const uint64_t passes = std::max<uint64_t>(1, 300'000 / one);  // about 0.3 ms per sample
-    std::vector<double> ns, cyc, clk;
     for (int s = 0; s < samples; ++s) {
         const double g0 = measure_ghz(100);
         body(1);  // the clock probe itself is tiny, but re-warm anyway
@@ -29,12 +32,18 @@ static Point measure(const std::function<void(uint64_t)>& body, uint64_t ops, in
         body(passes);
         const double t = double(now_ns() - t0) / double(passes * ops);
         const double g = (g0 + measure_ghz(100)) / 2;
-        ns.push_back(t);
-        cyc.push_back(t * g);
-        clk.push_back(g);
+        out.ns.push_back(t);
+        out.cyc.push_back(t * g);
+        out.clk.push_back(g);
     }
-    return {percentile(ns, .5), percentile(cyc, .5), percentile(ns, .1), percentile(ns, .9),
-            percentile(clk, .5)};
+}
+
+/// Let the L3 recover before a sweep. After a walk over a buffer much bigger than
+/// L3, a Core Ultra 7 165U P-core needs about 100 cycles per load instead of 62 at
+/// 8 MiB. Warming up for longer does not cure it; a short idle period does.
+static void settle() {
+    std::this_thread::sleep_for(std::chrono::milliseconds(300));
+    warm_up();
 }
 
 /// Runs a workload on another CPU for as long as the object lives.
@@ -54,28 +63,36 @@ private:
     std::thread t_;
 };
 
-static void print(const char* test, const Args& a, size_t kib, const Point& p) {
+static void print(const char* test, const Args& a, size_t kib, const Samples& s) {
     printf("%s,%s,%d,%d,%zu,%.4f,%.4f,%.4f,%.4f,%.3f\n", test, a.label.c_str(), a.cpu, a.partner,
-           kib, p.ns, p.cycles, p.ns_p10, p.ns_p90, p.ghz);
+           kib, percentile(s.ns, .5), percentile(s.cyc, .5), percentile(s.ns, .1),
+           percentile(s.ns, .9), percentile(s.clk, .5));
 }
 static const char* kHeader =
     "test,label,cpu,partner,kib,ns_per_op,cycles_per_op,ns_p10,ns_p90,ghz\n";
 
 int cmd_dcache(const Args& a) {
     pin(a.cpu);
-    warm_up();
     fputs(kHeader, stdout);
-    for (size_t kib : kSizesKiB) {
+    // Whole sweeps are repeated, rather than taking more samples in one go: a
+    // disturbance can outlast all of a point's samples, and each new buffer gets
+    // new physical pages, which decide how it maps onto L2 and L3.
+    std::map<size_t, Samples> points;
+    for (int round = 0; round < a.rounds; ++round) {
+      settle();
+      for (size_t kib : kSizesKiB) {
         ChaseBuffer mine(kib * 1024), theirs(kib * 1024);
         Partner partner(a.partner, [&](uint64_t n) { theirs.run(n * theirs.lines()); });
-        mine.run(2 * mine.lines());
+        // An 8 MiB buffer takes several laps to settle into L3.
+        mine.run((kib <= 16384 ? 8 : 2) * mine.lines());
         // On big buffers time a slice of the cycle, not all of it. Successive
         // slices continue around the cycle, so each line is still reused only
         // after every other line has been touched.
         const uint64_t slice = std::min<uint64_t>(mine.lines(), 16384);
-        const Point p = measure([&](uint64_t n) { mine.run(n * slice); }, slice, a.samples);
-        print("chase", a, kib, p);
+        measure([&](uint64_t n) { mine.run(n * slice); }, slice, a.samples, points[kib]);
+      }
     }
+    for (const auto& [kib, s] : points) print("chase", a, kib, s);
     return 0;
 }
 
@@ -144,7 +161,6 @@ private:
 
 int cmd_icache(const Args& a) {
     pin(a.cpu);
-    warm_up();
     fputs(kHeader, stdout);
     // kib is the code footprint of the 64-byte-stride variant. jump16 executes
     // the same number of jumps packed into a quarter of the space: if a slowdown
@@ -156,16 +172,22 @@ int cmd_icache(const Args& a) {
         {"jump16", [](size_t bytes) { return Code::jumps(bytes / 64, 16); }, 64},
         {"straight", [](size_t bytes) { return Code::straight(bytes); }, 4},
     };
-    for (const auto& v : variants)
+    std::map<size_t, Samples> points[std::size(variants)];
+    for (int round = 0; round < a.rounds; ++round) {
+      settle();
+      for (size_t i = 0; i < std::size(variants); ++i)
         for (size_t kib : kSizesKiB) {
+            const auto& v = variants[i];
             if (kib > 8192) break;
             const auto mine = v.make(kib * 1024), theirs = v.make(kib * 1024);
             Partner partner(a.partner, [&](uint64_t n) { theirs->run(n); });
             mine->run(2);
-            const Point p = measure([&](uint64_t n) { mine->run(n); }, kib * 1024 / v.op_bytes,
-                                    a.samples);
-            print(v.name, a, kib, p);
+            measure([&](uint64_t n) { mine->run(n); }, kib * 1024 / v.op_bytes, a.samples,
+                    points[i][kib]);
         }
+    }
+    for (size_t i = 0; i < std::size(variants); ++i)
+        for (const auto& [kib, s] : points[i]) print(variants[i].name, a, kib, s);
     return 0;
 }
 

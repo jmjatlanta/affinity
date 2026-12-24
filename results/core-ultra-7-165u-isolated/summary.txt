@@ -1,56 +1,87 @@
-J = jitter (gaps per second, % time lost, gap length in us), P = placement (ms).
-Medians over rounds; 'worst' and 'max' are over all rounds.
+J = jitter (gaps per second, % time lost, gap length in us), P = placement (ms),
+L = latency (us per operation of 384 loads).
+Medians over rounds; 'worst' and 'max' are over all rounds. P p50 and p95 are over all runs.
+Preemptions and CPU changes are totals. Settings: placement 10 rounds of 20 runs,
+latency 5 rounds of 40 runs, jitter 5 rounds of 4 s.
 
 ## Isolated: thread under test on CPU 2
-J idle/floating            gaps   845.0 worst  2687.0 lost 0.1816 worst 0.5591 p50 1.62 p99 11.6 max 549.6 chg 3
-J idle/pinned              gaps  1333.0 worst  1359.0 lost 0.3502 worst 0.3664 p50 2.60 p99 6.0 max 25.9 chg 0
-J busy/floating            gaps  1002.5 worst  2636.0 lost 2.1631 worst 30.0715 p50 2.84 p99 9.6 max 5003.8 chg 10
-J busy/pinned              gaps  1234.5 worst  1297.0 lost 0.2627 worst 0.2788 p50 2.12 p99 3.5 max 15.5 chg 0
-P idle/floating            p50 15.75 p95 15.97 max 17.41 preempt 24 rounds [15.79, 15.75, 14.25, 14.13, 14.19]
-P idle/pinned              p50 15.73 p95 15.88 max 16.23 preempt 1 rounds [15.72, 15.75, 15.73, 15.72, 15.73]
-P idle/pinned-cpu4         p50 12.37 p95 12.80 max 13.25 preempt 9 rounds [12.37, 12.37, 12.37, 12.38, 12.38]
-P idle/pinned-cpu12        p50 22.47 p95 22.51 max 27.48 preempt 20 rounds [22.47, 22.47, 22.48, 22.47, 22.47]
-P busy/floating            p50 14.02 p95 25.88 max 40.70 preempt 89 rounds [13.84, 14.85, 13.87, 15.14, 13.89]
-P busy/pinned              p50 16.98 p95 17.10 max 17.14 preempt 0 rounds [16.9, 16.94, 17.0, 17.03, 17.03]
+J idle/floating          gaps  2119.7 worst  2340.8 lost 0.5021 worst 0.5174 p50 2.02 p99 4.6 p99.9 12.2 max 564.6 chg 3
+J idle/pinned            gaps  1271.5 worst  1370.7 lost 0.3495 worst 0.3747 p50 2.67 p99 4.5 p99.9 9.1 max 29.0 chg 0
+J busy/floating          gaps  2273.7 worst  2755.5 lost 9.7840 worst 13.0309 p50 2.06 p99 3003.4 p99.9 3005.3 max 3543.4 chg 13
+J busy/pinned            gaps   973.0 worst   981.5 lost 0.2087 worst 0.2162 p50 2.07 p99 3.5 p99.9 6.7 max 19.3 chg 0
+P idle/floating          p50 15.73 p95 15.83 max 16.28 preempt 4 rounds [15.75, 15.74, 15.75, 15.75, 15.76, 12.37, 12.37, 15.77, 12.38, 12.4]
+P idle/pinned            p50 15.72 p95 15.87 max 17.64 preempt 0 rounds [15.73, 15.72, 15.73, 15.71, 15.73, 15.72, 15.72, 15.71, 15.72, 15.72]
+P idle/pinned-cpu4       p50 12.37 p95 12.56 max 13.48 preempt 8 rounds [12.37, 12.37, 12.37, 12.37, 12.37, 12.37, 12.37, 12.37, 12.37, 12.37]
+P idle/pinned-cpu12      p50 22.47 p95 22.50 max 27.66 preempt 7 rounds [22.47, 22.47, 22.47, 22.47, 22.47, 22.47, 22.47, 22.47, 22.47, 22.47]
+P busy/floating          p50 14.61 p95 30.18 max 46.49 preempt 149 rounds [13.87, 19.11, 14.06, 14.72, 30.18, 15.05, 13.88, 19.5, 14.05, 13.91]
+P busy/pinned            p50 16.55 p95 16.72 max 18.68 preempt 0 rounds [16.26, 16.39, 16.42, 16.45, 16.52, 16.59, 16.63, 16.65, 16.66, 16.65]
+L idle/floating          p50 0.398 p99 0.400 p99.9 0.711 worst 1.393 max 34.8 preempt 6 chg 3
+L idle/pinned            p50 0.398 p99 0.400 p99.9 0.403 worst 0.408 max 5.0 preempt 0 chg 0
+L idle/pinned-cpu4       p50 0.310 p99 0.315 p99.9 0.983 worst 1.234 max 171.3 preempt 3 chg 0
+L idle/pinned-cpu12      p50 0.562 p99 0.569 p99.9 0.976 worst 1.704 max 92.4 preempt 7 chg 0
+L busy/floating          p50 0.347 p99 0.407 p99.9 0.626 worst 0.661 max 3016.6 preempt 170 chg 7
+L busy/pinned            p50 0.424 p99 0.434 p99.9 0.516 worst 0.619 max 7.9 preempt 0 chg 0
 
 ## Control, same boot: thread under test on CPU 0, not isolated
-J idle/floating            gaps  2142.5 worst  2794.5 lost 0.4983 worst 0.5944 p50 2.12 p99 7.6 max 553.1 chg 4
-J idle/pinned              gaps  2237.5 worst  2296.0 lost 0.5323 worst 0.5523 p50 2.12 p99 7.5 max 561.6 chg 0
-J busy/floating            gaps  2222.5 worst  2709.0 lost 9.0788 worst 18.1302 p50 2.44 p99 3002.7 max 4005.5 chg 9
-J busy/pinned              gaps  2185.9 worst  2534.5 lost 18.3758 worst 28.8176 p50 2.71 p99 3004.6 max 4005.7 chg 0
-J busy/pinned+reserved     gaps  2749.5 worst  2775.5 lost 0.7102 worst 0.7287 p50 2.11 p99 5.7 max 560.3 chg 0
-P idle/floating            p50 15.77 p95 16.32 max 17.12 preempt 29 rounds [15.77, 15.79, 15.8, 15.76, 15.77]
-P idle/pinned              p50 15.77 p95 16.00 max 17.48 preempt 13 rounds [15.79, 15.78, 15.75, 15.77, 15.76]
-P busy/floating            p50 20.16 p95 40.25 max 44.25 preempt 246 rounds [13.87, 20.3, 20.4, 20.36, 13.87]
-P busy/pinned              p50 20.31 p95 40.62 max 42.12 preempt 405 rounds [19.88, 20.31, 20.33, 20.34, 20.38]
-P busy/pinned+reserved     p50 16.47 p95 16.76 max 18.52 preempt 14 rounds [16.42, 16.47, 16.52, 16.48, 16.5]
+J idle/floating          gaps  2066.2 worst  2327.2 lost 0.4950 worst 0.5523 p50 2.18 p99 4.9 p99.9 12.6 max 559.6 chg 5
+J idle/pinned            gaps  2189.7 worst  2200.5 lost 0.5277 worst 0.5378 p50 2.22 p99 4.7 p99.9 12.4 max 553.9 chg 0
+J busy/floating          gaps  2131.7 worst  2482.0 lost 10.4573 worst 11.2972 p50 2.65 p99 3003.6 p99.9 3005.4 max 5004.1 chg 15
+J busy/pinned            gaps  2035.5 worst  2259.5 lost 23.2751 worst 32.6873 p50 2.77 p99 3004.4 p99.9 3005.6 max 5004.0 chg 0
+J busy/pinned+reserved   gaps  2722.2 worst  2752.2 lost 0.7068 worst 0.7263 p50 2.09 p99 5.1 p99.9 6.8 max 552.5 chg 0
+P idle/floating          p50 15.75 p95 15.89 max 16.48 preempt 8 rounds [15.74, 15.77, 15.74, 15.74, 15.76, 15.74, 15.75, 15.74, 15.76, 15.74]
+P idle/pinned            p50 15.75 p95 15.87 max 17.88 preempt 3 rounds [15.75, 15.74, 15.76, 15.76, 15.75, 15.74, 15.75, 15.75, 15.75, 15.75]
+P busy/floating          p50 19.77 p95 37.22 max 40.78 preempt 292 rounds [15.19, 19.76, 13.87, 20.03, 19.84, 15.22, 22.31, 15.2, 19.79, 19.92]
+P busy/pinned            p50 20.13 p95 41.00 max 41.37 preempt 519 rounds [19.8, 19.82, 20.03, 34.62, 36.24, 37.56, 34.47, 38.12, 20.18, 19.87]
+P busy/pinned+reserved   p50 16.17 p95 16.32 max 18.08 preempt 3 rounds [16.16, 16.17, 16.15, 16.16, 16.15, 16.17, 16.2, 16.19, 16.19, 16.17]
+L idle/floating          p50 0.398 p99 0.400 p99.9 0.667 worst 0.844 max 46.5 preempt 5 chg 4
+L idle/pinned            p50 0.398 p99 0.400 p99.9 0.712 worst 0.777 max 559.1 preempt 2 chg 0
+L busy/floating          p50 0.379 p99 0.536 p99.9 1.891 worst 2.769 max 3020.5 preempt 225 chg 5
+L busy/pinned            p50 0.520 p99 0.746 p99.9 2.817 worst 3.097 max 4005.1 preempt 359 chg 0
+L busy/pinned+reserved   p50 0.407 p99 0.417 p99.9 2.075 worst 2.209 max 556.7 preempt 6 chg 0
 
 ## Interrupts during jitter [CPU 0, CPU 2, CPU 3, CPU 5]
 (rows with 5 or fewer on both CPU 2 and CPU 3 are left out, unless CPU 0 had over 2,000)
-198: [0, 0, 70, 0] -PCI-MSIX-0000:00:14.3 4-edge iwlwifi:queue_4
-LOC: [68746, 30, 119, 24190] Local timer interrupts
-IWI: [0, 14, 109, 0] IRQ work interrupts
-CAL: [110, 36, 3, 151] Function call interrupts
-TLB: [102, 55, 0, 125] TLB shootdowns
-TRM: [45765, 26999, 26986, 37824] Thermal event interrupts
+LOC: [106475, 38, 10, 44228] Local timer interrupts
+IWI: [1, 9, 12, 0] IRQ work interrupts
+CAL: [118, 62, 10, 126] Function call interrupts
+TLB: [108, 70, 0, 148] TLB shootdowns
+TRM: [105416, 47725, 47712, 74608] Thermal event interrupts
 
 ## Interrupts during placement [CPU 0, CPU 2, CPU 3, CPU 5]
 (rows with 5 or fewer on both CPU 2 and CPU 3 are left out, unless CPU 0 had over 2,000)
-198: [0, 0, 48, 0] -PCI-MSIX-0000:00:14.3 4-edge iwlwifi:queue_4
-LOC: [49703, 5, 58, 10798] Local timer interrupts
-IWI: [0, 3, 86, 0] IRQ work interrupts
-CAL: [85, 13, 0, 123] Function call interrupts
-TLB: [104, 25, 0, 126] TLB shootdowns
-TRM: [15580, 5950, 5943, 15712] Thermal event interrupts
+LOC: [78088, 2, 9, 14386] Local timer interrupts
+IWI: [0, 1, 10, 0] IRQ work interrupts
+CAL: [134, 21, 0, 177] Function call interrupts
+TLB: [194, 30, 0, 235] TLB shootdowns
+TRM: [20432, 6828, 6817, 18322] Thermal event interrupts
+
+## Interrupts during latency [CPU 0, CPU 2, CPU 3, CPU 5]
+(rows with 5 or fewer on both CPU 2 and CPU 3 are left out, unless CPU 0 had over 2,000)
+LOC: [50427, 0, 4, 10873] Local timer interrupts
+CAL: [73, 10, 0, 102] Function call interrupts
+TLB: [106, 35, 0, 116] TLB shootdowns
+TRM: [16724, 5752, 5733, 14734] Thermal event interrupts
 
 ## Interrupts during jitter-cpu0 [CPU 0, CPU 2, CPU 3, CPU 5]
 (rows with 5 or fewer on both CPU 2 and CPU 3 are left out, unless CPU 0 had over 2,000)
-198: [0, 0, 88, 0] -PCI-MSIX-0000:00:14.3 4-edge iwlwifi:queue_4
-LOC: [88921, 4, 92, 36678] Local timer interrupts
-IWI: [0, 3, 160, 0] IRQ work interrupts
-TRM: [86744, 150, 150, 58810] Thermal event interrupts
+198: [0, 0, 7, 0] IR-PCI-MSIX-0000:00:14.3 4-edge iwlwifi:queue_4
+LOC: [137958, 5, 10, 65690] Local timer interrupts
+IWI: [0, 4, 14, 0] IRQ work interrupts
+TRM: [171188, 176, 176, 115012] Thermal event interrupts
 
-## CPU 2 interrupts per second, separate diagnostic run (jitter --seconds 4 --rounds 2)
+## Interrupts during placement-cpu0 [CPU 0, CPU 2, CPU 3, CPU 5]
+(rows with 5 or fewer on both CPU 2 and CPU 3 are left out, unless CPU 0 had over 2,000)
+LOC: [94469, 1, 7, 23511] Local timer interrupts
+IWI: [0, 0, 10, 0] IRQ work interrupts
+TRM: [31640, 174, 174, 35116] Thermal event interrupts
+
+## Interrupts during latency-cpu0 [CPU 0, CPU 2, CPU 3, CPU 5]
+(rows with 5 or fewer on both CPU 2 and CPU 3 are left out, unless CPU 0 had over 2,000)
+LOC: [57667, 1, 4, 18595] Local timer interrupts
+IWI: [1, 1, 7, 0] IRQ work interrupts
+TRM: [26549, 84, 84, 29444] Thermal event interrupts
+
+## CPU 2 interrupts per second, separate diagnostic run (before the results above were redone; jitter --seconds 4 --rounds 2)
 Sampled once a second; full seconds inside each pinned condition.
 condition     thermal event  package throttle count  local timer  gaps_per_s
 idle/pinned   1267-1345      1265-1346               0-3          1339, 1353

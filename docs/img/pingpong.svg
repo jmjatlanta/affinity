@@ -2,393 +2,393 @@
 <text x="20.0" y="50.0" font-size="12.5" text-anchor="start" fill="#666666" font-weight="400" >Median round trip in nanoseconds. Darker is slower.</text>
 <text x="54.0" y="113.0" font-size="12" text-anchor="end" fill="#666666" font-weight="400" >0</text>
 <text x="83.0" y="82.0" font-size="12" text-anchor="middle" fill="#666666" font-weight="400" >0</text>
-<rect x="102.0" y="90.0" width="36.0" height="36.0" rx="2" fill="#cce3fd"><title>CPU 0 and 1: 31 ns</title></rect>
-<text x="120.0" y="112.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >31</text>
-<rect x="140.0" y="90.0" width="36.0" height="36.0" rx="2" fill="#b6d5f8"><title>CPU 0 and 2: 71 ns</title></rect>
-<text x="158.0" y="112.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >71</text>
+<rect x="102.0" y="90.0" width="36.0" height="36.0" rx="2" fill="#cce3fd"><title>CPU 0 and 1: 30 ns</title></rect>
+<text x="120.0" y="112.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >30</text>
+<rect x="140.0" y="90.0" width="36.0" height="36.0" rx="2" fill="#b6d5f8"><title>CPU 0 and 2: 68 ns</title></rect>
+<text x="158.0" y="112.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >68</text>
 <rect x="178.0" y="90.0" width="36.0" height="36.0" rx="2" fill="#b6d5f8"><title>CPU 0 and 3: 68 ns</title></rect>
 <text x="196.0" y="112.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >68</text>
 <rect x="216.0" y="90.0" width="36.0" height="36.0" rx="2" fill="#b6d5f8"><title>CPU 0 and 4: 71 ns</title></rect>
 <text x="234.0" y="112.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >71</text>
-<rect x="254.0" y="90.0" width="36.0" height="36.0" rx="2" fill="#b6d5f8"><title>CPU 0 and 5: 70 ns</title></rect>
-<text x="272.0" y="112.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >70</text>
-<rect x="292.0" y="90.0" width="36.0" height="36.0" rx="2" fill="#b6d5f8"><title>CPU 0 and 6: 72 ns</title></rect>
-<text x="310.0" y="112.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >72</text>
-<rect x="330.0" y="90.0" width="36.0" height="36.0" rx="2" fill="#b6d5f8"><title>CPU 0 and 7: 70 ns</title></rect>
-<text x="348.0" y="112.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >70</text>
-<rect x="368.0" y="90.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 0 and 8: 107 ns</title></rect>
-<text x="386.0" y="112.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >107</text>
-<rect x="406.0" y="90.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 0 and 9: 106 ns</title></rect>
-<text x="424.0" y="112.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >106</text>
-<rect x="444.0" y="90.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 0 and 10: 107 ns</title></rect>
-<text x="462.0" y="112.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >107</text>
-<rect x="482.0" y="90.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 0 and 11: 106 ns</title></rect>
-<text x="500.0" y="112.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >106</text>
-<rect x="520.0" y="90.0" width="36.0" height="36.0" rx="2" fill="#338ced"><title>CPU 0 and 12: 186 ns</title></rect>
-<text x="538.0" y="112.0" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="400" >186</text>
-<rect x="558.0" y="90.0" width="36.0" height="36.0" rx="2" fill="#338ced"><title>CPU 0 and 13: 187 ns</title></rect>
-<text x="576.0" y="112.0" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="400" >187</text>
+<rect x="254.0" y="90.0" width="36.0" height="36.0" rx="2" fill="#b6d5f8"><title>CPU 0 and 5: 71 ns</title></rect>
+<text x="272.0" y="112.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >71</text>
+<rect x="292.0" y="90.0" width="36.0" height="36.0" rx="2" fill="#b6d5f8"><title>CPU 0 and 6: 71 ns</title></rect>
+<text x="310.0" y="112.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >71</text>
+<rect x="330.0" y="90.0" width="36.0" height="36.0" rx="2" fill="#9dc8f7"><title>CPU 0 and 7: 95 ns</title></rect>
+<text x="348.0" y="112.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >95</text>
+<rect x="368.0" y="90.0" width="36.0" height="36.0" rx="2" fill="#9dc8f7"><title>CPU 0 and 8: 91 ns</title></rect>
+<text x="386.0" y="112.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >91</text>
+<rect x="406.0" y="90.0" width="36.0" height="36.0" rx="2" fill="#b6d5f8"><title>CPU 0 and 9: 71 ns</title></rect>
+<text x="424.0" y="112.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >71</text>
+<rect x="444.0" y="90.0" width="36.0" height="36.0" rx="2" fill="#b6d5f8"><title>CPU 0 and 10: 71 ns</title></rect>
+<text x="462.0" y="112.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >71</text>
+<rect x="482.0" y="90.0" width="36.0" height="36.0" rx="2" fill="#b6d5f8"><title>CPU 0 and 11: 71 ns</title></rect>
+<text x="500.0" y="112.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >71</text>
+<rect x="520.0" y="90.0" width="36.0" height="36.0" rx="2" fill="#519ced"><title>CPU 0 and 12: 182 ns</title></rect>
+<text x="538.0" y="112.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >182</text>
+<rect x="558.0" y="90.0" width="36.0" height="36.0" rx="2" fill="#519ced"><title>CPU 0 and 13: 184 ns</title></rect>
+<text x="576.0" y="112.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >184</text>
 <text x="54.0" y="151.0" font-size="12" text-anchor="end" fill="#666666" font-weight="400" >1</text>
 <text x="121.0" y="82.0" font-size="12" text-anchor="middle" fill="#666666" font-weight="400" >1</text>
-<rect x="64.0" y="128.0" width="36.0" height="36.0" rx="2" fill="#cce3fd"><title>CPU 1 and 0: 31 ns</title></rect>
-<text x="82.0" y="150.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >31</text>
-<rect x="140.0" y="128.0" width="36.0" height="36.0" rx="2" fill="#b6d5f8"><title>CPU 1 and 2: 67 ns</title></rect>
-<text x="158.0" y="150.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >67</text>
+<rect x="64.0" y="128.0" width="36.0" height="36.0" rx="2" fill="#cce3fd"><title>CPU 1 and 0: 30 ns</title></rect>
+<text x="82.0" y="150.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >30</text>
+<rect x="140.0" y="128.0" width="36.0" height="36.0" rx="2" fill="#b6d5f8"><title>CPU 1 and 2: 69 ns</title></rect>
+<text x="158.0" y="150.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >69</text>
 <rect x="178.0" y="128.0" width="36.0" height="36.0" rx="2" fill="#b6d5f8"><title>CPU 1 and 3: 68 ns</title></rect>
 <text x="196.0" y="150.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >68</text>
-<rect x="216.0" y="128.0" width="36.0" height="36.0" rx="2" fill="#b6d5f8"><title>CPU 1 and 4: 70 ns</title></rect>
-<text x="234.0" y="150.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >70</text>
+<rect x="216.0" y="128.0" width="36.0" height="36.0" rx="2" fill="#b6d5f8"><title>CPU 1 and 4: 71 ns</title></rect>
+<text x="234.0" y="150.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >71</text>
 <rect x="254.0" y="128.0" width="36.0" height="36.0" rx="2" fill="#b6d5f8"><title>CPU 1 and 5: 71 ns</title></rect>
 <text x="272.0" y="150.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >71</text>
 <rect x="292.0" y="128.0" width="36.0" height="36.0" rx="2" fill="#b6d5f8"><title>CPU 1 and 6: 71 ns</title></rect>
 <text x="310.0" y="150.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >71</text>
 <rect x="330.0" y="128.0" width="36.0" height="36.0" rx="2" fill="#b6d5f8"><title>CPU 1 and 7: 71 ns</title></rect>
 <text x="348.0" y="150.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >71</text>
-<rect x="368.0" y="128.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 1 and 8: 108 ns</title></rect>
-<text x="386.0" y="150.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >108</text>
-<rect x="406.0" y="128.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 1 and 9: 107 ns</title></rect>
-<text x="424.0" y="150.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >107</text>
-<rect x="444.0" y="128.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 1 and 10: 107 ns</title></rect>
-<text x="462.0" y="150.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >107</text>
-<rect x="482.0" y="128.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 1 and 11: 108 ns</title></rect>
-<text x="500.0" y="150.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >108</text>
-<rect x="520.0" y="128.0" width="36.0" height="36.0" rx="2" fill="#519ced"><title>CPU 1 and 12: 182 ns</title></rect>
-<text x="538.0" y="150.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >182</text>
-<rect x="558.0" y="128.0" width="36.0" height="36.0" rx="2" fill="#519ced"><title>CPU 1 and 13: 183 ns</title></rect>
-<text x="576.0" y="150.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >183</text>
+<rect x="368.0" y="128.0" width="36.0" height="36.0" rx="2" fill="#b6d5f8"><title>CPU 1 and 8: 71 ns</title></rect>
+<text x="386.0" y="150.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >71</text>
+<rect x="406.0" y="128.0" width="36.0" height="36.0" rx="2" fill="#b6d5f8"><title>CPU 1 and 9: 72 ns</title></rect>
+<text x="424.0" y="150.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >72</text>
+<rect x="444.0" y="128.0" width="36.0" height="36.0" rx="2" fill="#b6d5f8"><title>CPU 1 and 10: 71 ns</title></rect>
+<text x="462.0" y="150.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >71</text>
+<rect x="482.0" y="128.0" width="36.0" height="36.0" rx="2" fill="#b6d5f8"><title>CPU 1 and 11: 71 ns</title></rect>
+<text x="500.0" y="150.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >71</text>
+<rect x="520.0" y="128.0" width="36.0" height="36.0" rx="2" fill="#519ced"><title>CPU 1 and 12: 183 ns</title></rect>
+<text x="538.0" y="150.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >183</text>
+<rect x="558.0" y="128.0" width="36.0" height="36.0" rx="2" fill="#519ced"><title>CPU 1 and 13: 187 ns</title></rect>
+<text x="576.0" y="150.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >187</text>
 <text x="54.0" y="189.0" font-size="12" text-anchor="end" fill="#666666" font-weight="400" >2</text>
 <text x="159.0" y="82.0" font-size="12" text-anchor="middle" fill="#666666" font-weight="400" >2</text>
-<rect x="64.0" y="166.0" width="36.0" height="36.0" rx="2" fill="#b6d5f8"><title>CPU 2 and 0: 71 ns</title></rect>
-<text x="82.0" y="188.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >71</text>
-<rect x="102.0" y="166.0" width="36.0" height="36.0" rx="2" fill="#b6d5f8"><title>CPU 2 and 1: 67 ns</title></rect>
-<text x="120.0" y="188.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >67</text>
-<rect x="178.0" y="166.0" width="36.0" height="36.0" rx="2" fill="#cce3fd"><title>CPU 2 and 3: 32 ns</title></rect>
-<text x="196.0" y="188.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >32</text>
-<rect x="216.0" y="166.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 2 and 4: 106 ns</title></rect>
-<text x="234.0" y="188.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >106</text>
-<rect x="254.0" y="166.0" width="36.0" height="36.0" rx="2" fill="#9dc8f7"><title>CPU 2 and 5: 81 ns</title></rect>
-<text x="272.0" y="188.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >81</text>
-<rect x="292.0" y="166.0" width="36.0" height="36.0" rx="2" fill="#9dc8f7"><title>CPU 2 and 6: 79 ns</title></rect>
-<text x="310.0" y="188.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >79</text>
-<rect x="330.0" y="166.0" width="36.0" height="36.0" rx="2" fill="#9dc8f7"><title>CPU 2 and 7: 81 ns</title></rect>
-<text x="348.0" y="188.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >81</text>
-<rect x="368.0" y="166.0" width="36.0" height="36.0" rx="2" fill="#6aabf1"><title>CPU 2 and 8: 131 ns</title></rect>
-<text x="386.0" y="188.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >131</text>
-<rect x="406.0" y="166.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 2 and 9: 128 ns</title></rect>
-<text x="424.0" y="188.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >128</text>
-<rect x="444.0" y="166.0" width="36.0" height="36.0" rx="2" fill="#6aabf1"><title>CPU 2 and 10: 133 ns</title></rect>
-<text x="462.0" y="188.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >133</text>
-<rect x="482.0" y="166.0" width="36.0" height="36.0" rx="2" fill="#6aabf1"><title>CPU 2 and 11: 137 ns</title></rect>
-<text x="500.0" y="188.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >137</text>
-<rect x="520.0" y="166.0" width="36.0" height="36.0" rx="2" fill="#519ced"><title>CPU 2 and 12: 182 ns</title></rect>
-<text x="538.0" y="188.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >182</text>
-<rect x="558.0" y="166.0" width="36.0" height="36.0" rx="2" fill="#0e3d7e"><title>CPU 2 and 13: 360 ns</title></rect>
-<text x="576.0" y="188.0" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="400" >360</text>
+<rect x="64.0" y="166.0" width="36.0" height="36.0" rx="2" fill="#b6d5f8"><title>CPU 2 and 0: 68 ns</title></rect>
+<text x="82.0" y="188.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >68</text>
+<rect x="102.0" y="166.0" width="36.0" height="36.0" rx="2" fill="#b6d5f8"><title>CPU 2 and 1: 69 ns</title></rect>
+<text x="120.0" y="188.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >69</text>
+<rect x="178.0" y="166.0" width="36.0" height="36.0" rx="2" fill="#cce3fd"><title>CPU 2 and 3: 31 ns</title></rect>
+<text x="196.0" y="188.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >31</text>
+<rect x="216.0" y="166.0" width="36.0" height="36.0" rx="2" fill="#9dc8f7"><title>CPU 2 and 4: 92 ns</title></rect>
+<text x="234.0" y="188.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >92</text>
+<rect x="254.0" y="166.0" width="36.0" height="36.0" rx="2" fill="#9dc8f7"><title>CPU 2 and 5: 78 ns</title></rect>
+<text x="272.0" y="188.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >78</text>
+<rect x="292.0" y="166.0" width="36.0" height="36.0" rx="2" fill="#9dc8f7"><title>CPU 2 and 6: 76 ns</title></rect>
+<text x="310.0" y="188.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >76</text>
+<rect x="330.0" y="166.0" width="36.0" height="36.0" rx="2" fill="#9dc8f7"><title>CPU 2 and 7: 77 ns</title></rect>
+<text x="348.0" y="188.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >77</text>
+<rect x="368.0" y="166.0" width="36.0" height="36.0" rx="2" fill="#9dc8f7"><title>CPU 2 and 8: 84 ns</title></rect>
+<text x="386.0" y="188.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >84</text>
+<rect x="406.0" y="166.0" width="36.0" height="36.0" rx="2" fill="#9dc8f7"><title>CPU 2 and 9: 89 ns</title></rect>
+<text x="424.0" y="188.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >89</text>
+<rect x="444.0" y="166.0" width="36.0" height="36.0" rx="2" fill="#9dc8f7"><title>CPU 2 and 10: 82 ns</title></rect>
+<text x="462.0" y="188.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >82</text>
+<rect x="482.0" y="166.0" width="36.0" height="36.0" rx="2" fill="#9dc8f7"><title>CPU 2 and 11: 92 ns</title></rect>
+<text x="500.0" y="188.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >92</text>
+<rect x="520.0" y="166.0" width="36.0" height="36.0" rx="2" fill="#519ced"><title>CPU 2 and 12: 179 ns</title></rect>
+<text x="538.0" y="188.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >179</text>
+<rect x="558.0" y="166.0" width="36.0" height="36.0" rx="2" fill="#519ced"><title>CPU 2 and 13: 179 ns</title></rect>
+<text x="576.0" y="188.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >179</text>
 <text x="54.0" y="227.0" font-size="12" text-anchor="end" fill="#666666" font-weight="400" >3</text>
 <text x="197.0" y="82.0" font-size="12" text-anchor="middle" fill="#666666" font-weight="400" >3</text>
 <rect x="64.0" y="204.0" width="36.0" height="36.0" rx="2" fill="#b6d5f8"><title>CPU 3 and 0: 68 ns</title></rect>
 <text x="82.0" y="226.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >68</text>
 <rect x="102.0" y="204.0" width="36.0" height="36.0" rx="2" fill="#b6d5f8"><title>CPU 3 and 1: 68 ns</title></rect>
 <text x="120.0" y="226.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >68</text>
-<rect x="140.0" y="204.0" width="36.0" height="36.0" rx="2" fill="#cce3fd"><title>CPU 3 and 2: 32 ns</title></rect>
-<text x="158.0" y="226.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >32</text>
-<rect x="216.0" y="204.0" width="36.0" height="36.0" rx="2" fill="#9dc8f7"><title>CPU 3 and 4: 76 ns</title></rect>
-<text x="234.0" y="226.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >76</text>
-<rect x="254.0" y="204.0" width="36.0" height="36.0" rx="2" fill="#9dc8f7"><title>CPU 3 and 5: 95 ns</title></rect>
-<text x="272.0" y="226.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >95</text>
-<rect x="292.0" y="204.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 3 and 6: 106 ns</title></rect>
-<text x="310.0" y="226.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >106</text>
-<rect x="330.0" y="204.0" width="36.0" height="36.0" rx="2" fill="#9dc8f7"><title>CPU 3 and 7: 90 ns</title></rect>
-<text x="348.0" y="226.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >90</text>
-<rect x="368.0" y="204.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 3 and 8: 127 ns</title></rect>
-<text x="386.0" y="226.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >127</text>
-<rect x="406.0" y="204.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 3 and 9: 128 ns</title></rect>
-<text x="424.0" y="226.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >128</text>
-<rect x="444.0" y="204.0" width="36.0" height="36.0" rx="2" fill="#6aabf1"><title>CPU 3 and 10: 137 ns</title></rect>
-<text x="462.0" y="226.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >137</text>
-<rect x="482.0" y="204.0" width="36.0" height="36.0" rx="2" fill="#6aabf1"><title>CPU 3 and 11: 132 ns</title></rect>
-<text x="500.0" y="226.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >132</text>
-<rect x="520.0" y="204.0" width="36.0" height="36.0" rx="2" fill="#338ced"><title>CPU 3 and 12: 187 ns</title></rect>
-<text x="538.0" y="226.0" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="400" >187</text>
-<rect x="558.0" y="204.0" width="36.0" height="36.0" rx="2" fill="#519ced"><title>CPU 3 and 13: 182 ns</title></rect>
-<text x="576.0" y="226.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >182</text>
+<rect x="140.0" y="204.0" width="36.0" height="36.0" rx="2" fill="#cce3fd"><title>CPU 3 and 2: 31 ns</title></rect>
+<text x="158.0" y="226.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >31</text>
+<rect x="216.0" y="204.0" width="36.0" height="36.0" rx="2" fill="#9dc8f7"><title>CPU 3 and 4: 75 ns</title></rect>
+<text x="234.0" y="226.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >75</text>
+<rect x="254.0" y="204.0" width="36.0" height="36.0" rx="2" fill="#9dc8f7"><title>CPU 3 and 5: 84 ns</title></rect>
+<text x="272.0" y="226.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >84</text>
+<rect x="292.0" y="204.0" width="36.0" height="36.0" rx="2" fill="#9dc8f7"><title>CPU 3 and 6: 90 ns</title></rect>
+<text x="310.0" y="226.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >90</text>
+<rect x="330.0" y="204.0" width="36.0" height="36.0" rx="2" fill="#9dc8f7"><title>CPU 3 and 7: 89 ns</title></rect>
+<text x="348.0" y="226.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >89</text>
+<rect x="368.0" y="204.0" width="36.0" height="36.0" rx="2" fill="#9dc8f7"><title>CPU 3 and 8: 88 ns</title></rect>
+<text x="386.0" y="226.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >88</text>
+<rect x="406.0" y="204.0" width="36.0" height="36.0" rx="2" fill="#9dc8f7"><title>CPU 3 and 9: 89 ns</title></rect>
+<text x="424.0" y="226.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >89</text>
+<rect x="444.0" y="204.0" width="36.0" height="36.0" rx="2" fill="#9dc8f7"><title>CPU 3 and 10: 92 ns</title></rect>
+<text x="462.0" y="226.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >92</text>
+<rect x="482.0" y="204.0" width="36.0" height="36.0" rx="2" fill="#9dc8f7"><title>CPU 3 and 11: 95 ns</title></rect>
+<text x="500.0" y="226.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >95</text>
+<rect x="520.0" y="204.0" width="36.0" height="36.0" rx="2" fill="#519ced"><title>CPU 3 and 12: 177 ns</title></rect>
+<text x="538.0" y="226.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >177</text>
+<rect x="558.0" y="204.0" width="36.0" height="36.0" rx="2" fill="#519ced"><title>CPU 3 and 13: 178 ns</title></rect>
+<text x="576.0" y="226.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >178</text>
 <text x="54.0" y="265.0" font-size="12" text-anchor="end" fill="#666666" font-weight="400" >4</text>
 <text x="235.0" y="82.0" font-size="12" text-anchor="middle" fill="#666666" font-weight="400" >4</text>
 <rect x="64.0" y="242.0" width="36.0" height="36.0" rx="2" fill="#b6d5f8"><title>CPU 4 and 0: 71 ns</title></rect>
 <text x="82.0" y="264.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >71</text>
-<rect x="102.0" y="242.0" width="36.0" height="36.0" rx="2" fill="#b6d5f8"><title>CPU 4 and 1: 70 ns</title></rect>
-<text x="120.0" y="264.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >70</text>
-<rect x="140.0" y="242.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 4 and 2: 106 ns</title></rect>
-<text x="158.0" y="264.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >106</text>
-<rect x="178.0" y="242.0" width="36.0" height="36.0" rx="2" fill="#9dc8f7"><title>CPU 4 and 3: 76 ns</title></rect>
-<text x="196.0" y="264.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >76</text>
-<rect x="254.0" y="242.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 4 and 5: 114 ns</title></rect>
-<text x="272.0" y="264.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >114</text>
-<rect x="292.0" y="242.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 4 and 6: 121 ns</title></rect>
-<text x="310.0" y="264.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >121</text>
-<rect x="330.0" y="242.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 4 and 7: 113 ns</title></rect>
-<text x="348.0" y="264.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >113</text>
-<rect x="368.0" y="242.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 4 and 8: 111 ns</title></rect>
-<text x="386.0" y="264.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >111</text>
-<rect x="406.0" y="242.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 4 and 9: 112 ns</title></rect>
-<text x="424.0" y="264.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >112</text>
-<rect x="444.0" y="242.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 4 and 10: 111 ns</title></rect>
-<text x="462.0" y="264.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >111</text>
-<rect x="482.0" y="242.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 4 and 11: 111 ns</title></rect>
-<text x="500.0" y="264.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >111</text>
-<rect x="520.0" y="242.0" width="36.0" height="36.0" rx="2" fill="#0e3d7e"><title>CPU 4 and 12: 367 ns</title></rect>
-<text x="538.0" y="264.0" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="400" >367</text>
-<rect x="558.0" y="242.0" width="36.0" height="36.0" rx="2" fill="#0e3d7e"><title>CPU 4 and 13: 362 ns</title></rect>
-<text x="576.0" y="264.0" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="400" >362</text>
+<rect x="102.0" y="242.0" width="36.0" height="36.0" rx="2" fill="#b6d5f8"><title>CPU 4 and 1: 71 ns</title></rect>
+<text x="120.0" y="264.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >71</text>
+<rect x="140.0" y="242.0" width="36.0" height="36.0" rx="2" fill="#9dc8f7"><title>CPU 4 and 2: 92 ns</title></rect>
+<text x="158.0" y="264.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >92</text>
+<rect x="178.0" y="242.0" width="36.0" height="36.0" rx="2" fill="#9dc8f7"><title>CPU 4 and 3: 75 ns</title></rect>
+<text x="196.0" y="264.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >75</text>
+<rect x="254.0" y="242.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 4 and 5: 110 ns</title></rect>
+<text x="272.0" y="264.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >110</text>
+<rect x="292.0" y="242.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 4 and 6: 111 ns</title></rect>
+<text x="310.0" y="264.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >111</text>
+<rect x="330.0" y="242.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 4 and 7: 111 ns</title></rect>
+<text x="348.0" y="264.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >111</text>
+<rect x="368.0" y="242.0" width="36.0" height="36.0" rx="2" fill="#b6d5f8"><title>CPU 4 and 8: 71 ns</title></rect>
+<text x="386.0" y="264.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >71</text>
+<rect x="406.0" y="242.0" width="36.0" height="36.0" rx="2" fill="#9dc8f7"><title>CPU 4 and 9: 89 ns</title></rect>
+<text x="424.0" y="264.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >89</text>
+<rect x="444.0" y="242.0" width="36.0" height="36.0" rx="2" fill="#b6d5f8"><title>CPU 4 and 10: 72 ns</title></rect>
+<text x="462.0" y="264.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >72</text>
+<rect x="482.0" y="242.0" width="36.0" height="36.0" rx="2" fill="#b6d5f8"><title>CPU 4 and 11: 72 ns</title></rect>
+<text x="500.0" y="264.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >72</text>
+<rect x="520.0" y="242.0" width="36.0" height="36.0" rx="2" fill="#0f4a96"><title>CPU 4 and 12: 356 ns</title></rect>
+<text x="538.0" y="264.0" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="400" >356</text>
+<rect x="558.0" y="242.0" width="36.0" height="36.0" rx="2" fill="#0f4a96"><title>CPU 4 and 13: 357 ns</title></rect>
+<text x="576.0" y="264.0" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="400" >357</text>
 <text x="54.0" y="303.0" font-size="12" text-anchor="end" fill="#666666" font-weight="400" >5</text>
 <text x="273.0" y="82.0" font-size="12" text-anchor="middle" fill="#666666" font-weight="400" >5</text>
-<rect x="64.0" y="280.0" width="36.0" height="36.0" rx="2" fill="#b6d5f8"><title>CPU 5 and 0: 70 ns</title></rect>
-<text x="82.0" y="302.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >70</text>
+<rect x="64.0" y="280.0" width="36.0" height="36.0" rx="2" fill="#b6d5f8"><title>CPU 5 and 0: 71 ns</title></rect>
+<text x="82.0" y="302.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >71</text>
 <rect x="102.0" y="280.0" width="36.0" height="36.0" rx="2" fill="#b6d5f8"><title>CPU 5 and 1: 71 ns</title></rect>
 <text x="120.0" y="302.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >71</text>
-<rect x="140.0" y="280.0" width="36.0" height="36.0" rx="2" fill="#9dc8f7"><title>CPU 5 and 2: 81 ns</title></rect>
-<text x="158.0" y="302.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >81</text>
-<rect x="178.0" y="280.0" width="36.0" height="36.0" rx="2" fill="#9dc8f7"><title>CPU 5 and 3: 95 ns</title></rect>
-<text x="196.0" y="302.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >95</text>
-<rect x="216.0" y="280.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 5 and 4: 114 ns</title></rect>
-<text x="234.0" y="302.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >114</text>
-<rect x="292.0" y="280.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 5 and 6: 116 ns</title></rect>
-<text x="310.0" y="302.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >116</text>
-<rect x="330.0" y="280.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 5 and 7: 109 ns</title></rect>
-<text x="348.0" y="302.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >109</text>
-<rect x="368.0" y="280.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 5 and 8: 111 ns</title></rect>
-<text x="386.0" y="302.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >111</text>
-<rect x="406.0" y="280.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 5 and 9: 111 ns</title></rect>
-<text x="424.0" y="302.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >111</text>
-<rect x="444.0" y="280.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 5 and 10: 111 ns</title></rect>
-<text x="462.0" y="302.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >111</text>
-<rect x="482.0" y="280.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 5 and 11: 111 ns</title></rect>
-<text x="500.0" y="302.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >111</text>
-<rect x="520.0" y="280.0" width="36.0" height="36.0" rx="2" fill="#0e3d7e"><title>CPU 5 and 12: 358 ns</title></rect>
-<text x="538.0" y="302.0" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="400" >358</text>
-<rect x="558.0" y="280.0" width="36.0" height="36.0" rx="2" fill="#0e3d7e"><title>CPU 5 and 13: 362 ns</title></rect>
-<text x="576.0" y="302.0" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="400" >362</text>
+<rect x="140.0" y="280.0" width="36.0" height="36.0" rx="2" fill="#9dc8f7"><title>CPU 5 and 2: 78 ns</title></rect>
+<text x="158.0" y="302.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >78</text>
+<rect x="178.0" y="280.0" width="36.0" height="36.0" rx="2" fill="#9dc8f7"><title>CPU 5 and 3: 84 ns</title></rect>
+<text x="196.0" y="302.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >84</text>
+<rect x="216.0" y="280.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 5 and 4: 110 ns</title></rect>
+<text x="234.0" y="302.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >110</text>
+<rect x="292.0" y="280.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 5 and 6: 110 ns</title></rect>
+<text x="310.0" y="302.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >110</text>
+<rect x="330.0" y="280.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 5 and 7: 110 ns</title></rect>
+<text x="348.0" y="302.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >110</text>
+<rect x="368.0" y="280.0" width="36.0" height="36.0" rx="2" fill="#b6d5f8"><title>CPU 5 and 8: 71 ns</title></rect>
+<text x="386.0" y="302.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >71</text>
+<rect x="406.0" y="280.0" width="36.0" height="36.0" rx="2" fill="#b6d5f8"><title>CPU 5 and 9: 73 ns</title></rect>
+<text x="424.0" y="302.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >73</text>
+<rect x="444.0" y="280.0" width="36.0" height="36.0" rx="2" fill="#9dc8f7"><title>CPU 5 and 10: 84 ns</title></rect>
+<text x="462.0" y="302.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >84</text>
+<rect x="482.0" y="280.0" width="36.0" height="36.0" rx="2" fill="#9dc8f7"><title>CPU 5 and 11: 78 ns</title></rect>
+<text x="500.0" y="302.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >78</text>
+<rect x="520.0" y="280.0" width="36.0" height="36.0" rx="2" fill="#0f4a96"><title>CPU 5 and 12: 357 ns</title></rect>
+<text x="538.0" y="302.0" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="400" >357</text>
+<rect x="558.0" y="280.0" width="36.0" height="36.0" rx="2" fill="#0f4a96"><title>CPU 5 and 13: 357 ns</title></rect>
+<text x="576.0" y="302.0" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="400" >357</text>
 <text x="54.0" y="341.0" font-size="12" text-anchor="end" fill="#666666" font-weight="400" >6</text>
 <text x="311.0" y="82.0" font-size="12" text-anchor="middle" fill="#666666" font-weight="400" >6</text>
-<rect x="64.0" y="318.0" width="36.0" height="36.0" rx="2" fill="#b6d5f8"><title>CPU 6 and 0: 72 ns</title></rect>
-<text x="82.0" y="340.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >72</text>
+<rect x="64.0" y="318.0" width="36.0" height="36.0" rx="2" fill="#b6d5f8"><title>CPU 6 and 0: 71 ns</title></rect>
+<text x="82.0" y="340.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >71</text>
 <rect x="102.0" y="318.0" width="36.0" height="36.0" rx="2" fill="#b6d5f8"><title>CPU 6 and 1: 71 ns</title></rect>
 <text x="120.0" y="340.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >71</text>
-<rect x="140.0" y="318.0" width="36.0" height="36.0" rx="2" fill="#9dc8f7"><title>CPU 6 and 2: 79 ns</title></rect>
-<text x="158.0" y="340.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >79</text>
-<rect x="178.0" y="318.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 6 and 3: 106 ns</title></rect>
-<text x="196.0" y="340.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >106</text>
-<rect x="216.0" y="318.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 6 and 4: 121 ns</title></rect>
-<text x="234.0" y="340.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >121</text>
-<rect x="254.0" y="318.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 6 and 5: 116 ns</title></rect>
-<text x="272.0" y="340.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >116</text>
-<rect x="330.0" y="318.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 6 and 7: 109 ns</title></rect>
-<text x="348.0" y="340.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >109</text>
-<rect x="368.0" y="318.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 6 and 8: 111 ns</title></rect>
-<text x="386.0" y="340.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >111</text>
-<rect x="406.0" y="318.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 6 and 9: 111 ns</title></rect>
-<text x="424.0" y="340.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >111</text>
-<rect x="444.0" y="318.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 6 and 10: 111 ns</title></rect>
-<text x="462.0" y="340.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >111</text>
-<rect x="482.0" y="318.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 6 and 11: 111 ns</title></rect>
-<text x="500.0" y="340.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >111</text>
-<rect x="520.0" y="318.0" width="36.0" height="36.0" rx="2" fill="#0e3d7e"><title>CPU 6 and 12: 361 ns</title></rect>
-<text x="538.0" y="340.0" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="400" >361</text>
-<rect x="558.0" y="318.0" width="36.0" height="36.0" rx="2" fill="#0e3d7e"><title>CPU 6 and 13: 361 ns</title></rect>
-<text x="576.0" y="340.0" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="400" >361</text>
+<rect x="140.0" y="318.0" width="36.0" height="36.0" rx="2" fill="#9dc8f7"><title>CPU 6 and 2: 76 ns</title></rect>
+<text x="158.0" y="340.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >76</text>
+<rect x="178.0" y="318.0" width="36.0" height="36.0" rx="2" fill="#9dc8f7"><title>CPU 6 and 3: 90 ns</title></rect>
+<text x="196.0" y="340.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >90</text>
+<rect x="216.0" y="318.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 6 and 4: 111 ns</title></rect>
+<text x="234.0" y="340.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >111</text>
+<rect x="254.0" y="318.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 6 and 5: 110 ns</title></rect>
+<text x="272.0" y="340.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >110</text>
+<rect x="330.0" y="318.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 6 and 7: 110 ns</title></rect>
+<text x="348.0" y="340.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >110</text>
+<rect x="368.0" y="318.0" width="36.0" height="36.0" rx="2" fill="#b6d5f8"><title>CPU 6 and 8: 71 ns</title></rect>
+<text x="386.0" y="340.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >71</text>
+<rect x="406.0" y="318.0" width="36.0" height="36.0" rx="2" fill="#b6d5f8"><title>CPU 6 and 9: 74 ns</title></rect>
+<text x="424.0" y="340.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >74</text>
+<rect x="444.0" y="318.0" width="36.0" height="36.0" rx="2" fill="#b6d5f8"><title>CPU 6 and 10: 72 ns</title></rect>
+<text x="462.0" y="340.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >72</text>
+<rect x="482.0" y="318.0" width="36.0" height="36.0" rx="2" fill="#9dc8f7"><title>CPU 6 and 11: 90 ns</title></rect>
+<text x="500.0" y="340.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >90</text>
+<rect x="520.0" y="318.0" width="36.0" height="36.0" rx="2" fill="#0f4a96"><title>CPU 6 and 12: 357 ns</title></rect>
+<text x="538.0" y="340.0" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="400" >357</text>
+<rect x="558.0" y="318.0" width="36.0" height="36.0" rx="2" fill="#0f4a96"><title>CPU 6 and 13: 357 ns</title></rect>
+<text x="576.0" y="340.0" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="400" >357</text>
 <text x="54.0" y="379.0" font-size="12" text-anchor="end" fill="#666666" font-weight="400" >7</text>
 <text x="349.0" y="82.0" font-size="12" text-anchor="middle" fill="#666666" font-weight="400" >7</text>
-<rect x="64.0" y="356.0" width="36.0" height="36.0" rx="2" fill="#b6d5f8"><title>CPU 7 and 0: 70 ns</title></rect>
-<text x="82.0" y="378.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >70</text>
+<rect x="64.0" y="356.0" width="36.0" height="36.0" rx="2" fill="#9dc8f7"><title>CPU 7 and 0: 95 ns</title></rect>
+<text x="82.0" y="378.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >95</text>
 <rect x="102.0" y="356.0" width="36.0" height="36.0" rx="2" fill="#b6d5f8"><title>CPU 7 and 1: 71 ns</title></rect>
 <text x="120.0" y="378.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >71</text>
-<rect x="140.0" y="356.0" width="36.0" height="36.0" rx="2" fill="#9dc8f7"><title>CPU 7 and 2: 81 ns</title></rect>
-<text x="158.0" y="378.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >81</text>
-<rect x="178.0" y="356.0" width="36.0" height="36.0" rx="2" fill="#9dc8f7"><title>CPU 7 and 3: 90 ns</title></rect>
-<text x="196.0" y="378.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >90</text>
-<rect x="216.0" y="356.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 7 and 4: 113 ns</title></rect>
-<text x="234.0" y="378.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >113</text>
-<rect x="254.0" y="356.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 7 and 5: 109 ns</title></rect>
-<text x="272.0" y="378.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >109</text>
-<rect x="292.0" y="356.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 7 and 6: 109 ns</title></rect>
-<text x="310.0" y="378.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >109</text>
-<rect x="368.0" y="356.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 7 and 8: 111 ns</title></rect>
-<text x="386.0" y="378.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >111</text>
-<rect x="406.0" y="356.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 7 and 9: 111 ns</title></rect>
-<text x="424.0" y="378.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >111</text>
-<rect x="444.0" y="356.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 7 and 10: 111 ns</title></rect>
-<text x="462.0" y="378.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >111</text>
-<rect x="482.0" y="356.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 7 and 11: 111 ns</title></rect>
-<text x="500.0" y="378.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >111</text>
-<rect x="520.0" y="356.0" width="36.0" height="36.0" rx="2" fill="#0e3d7e"><title>CPU 7 and 12: 359 ns</title></rect>
-<text x="538.0" y="378.0" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="400" >359</text>
-<rect x="558.0" y="356.0" width="36.0" height="36.0" rx="2" fill="#0e3d7e"><title>CPU 7 and 13: 358 ns</title></rect>
+<rect x="140.0" y="356.0" width="36.0" height="36.0" rx="2" fill="#9dc8f7"><title>CPU 7 and 2: 77 ns</title></rect>
+<text x="158.0" y="378.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >77</text>
+<rect x="178.0" y="356.0" width="36.0" height="36.0" rx="2" fill="#9dc8f7"><title>CPU 7 and 3: 89 ns</title></rect>
+<text x="196.0" y="378.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >89</text>
+<rect x="216.0" y="356.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 7 and 4: 111 ns</title></rect>
+<text x="234.0" y="378.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >111</text>
+<rect x="254.0" y="356.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 7 and 5: 110 ns</title></rect>
+<text x="272.0" y="378.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >110</text>
+<rect x="292.0" y="356.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 7 and 6: 110 ns</title></rect>
+<text x="310.0" y="378.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >110</text>
+<rect x="368.0" y="356.0" width="36.0" height="36.0" rx="2" fill="#9dc8f7"><title>CPU 7 and 8: 78 ns</title></rect>
+<text x="386.0" y="378.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >78</text>
+<rect x="406.0" y="356.0" width="36.0" height="36.0" rx="2" fill="#b6d5f8"><title>CPU 7 and 9: 70 ns</title></rect>
+<text x="424.0" y="378.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >70</text>
+<rect x="444.0" y="356.0" width="36.0" height="36.0" rx="2" fill="#b6d5f8"><title>CPU 7 and 10: 72 ns</title></rect>
+<text x="462.0" y="378.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >72</text>
+<rect x="482.0" y="356.0" width="36.0" height="36.0" rx="2" fill="#b6d5f8"><title>CPU 7 and 11: 71 ns</title></rect>
+<text x="500.0" y="378.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >71</text>
+<rect x="520.0" y="356.0" width="36.0" height="36.0" rx="2" fill="#0f4a96"><title>CPU 7 and 12: 358 ns</title></rect>
+<text x="538.0" y="378.0" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="400" >358</text>
+<rect x="558.0" y="356.0" width="36.0" height="36.0" rx="2" fill="#0f4a96"><title>CPU 7 and 13: 358 ns</title></rect>
 <text x="576.0" y="378.0" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="400" >358</text>
 <text x="54.0" y="417.0" font-size="12" text-anchor="end" fill="#666666" font-weight="400" >8</text>
 <text x="387.0" y="82.0" font-size="12" text-anchor="middle" fill="#666666" font-weight="400" >8</text>
-<rect x="64.0" y="394.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 8 and 0: 107 ns</title></rect>
-<text x="82.0" y="416.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >107</text>
-<rect x="102.0" y="394.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 8 and 1: 108 ns</title></rect>
-<text x="120.0" y="416.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >108</text>
-<rect x="140.0" y="394.0" width="36.0" height="36.0" rx="2" fill="#6aabf1"><title>CPU 8 and 2: 131 ns</title></rect>
-<text x="158.0" y="416.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >131</text>
-<rect x="178.0" y="394.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 8 and 3: 127 ns</title></rect>
-<text x="196.0" y="416.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >127</text>
-<rect x="216.0" y="394.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 8 and 4: 111 ns</title></rect>
-<text x="234.0" y="416.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >111</text>
-<rect x="254.0" y="394.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 8 and 5: 111 ns</title></rect>
-<text x="272.0" y="416.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >111</text>
-<rect x="292.0" y="394.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 8 and 6: 111 ns</title></rect>
-<text x="310.0" y="416.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >111</text>
-<rect x="330.0" y="394.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 8 and 7: 111 ns</title></rect>
-<text x="348.0" y="416.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >111</text>
-<rect x="406.0" y="394.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 8 and 9: 106 ns</title></rect>
-<text x="424.0" y="416.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >106</text>
-<rect x="444.0" y="394.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 8 and 10: 106 ns</title></rect>
-<text x="462.0" y="416.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >106</text>
+<rect x="64.0" y="394.0" width="36.0" height="36.0" rx="2" fill="#9dc8f7"><title>CPU 8 and 0: 91 ns</title></rect>
+<text x="82.0" y="416.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >91</text>
+<rect x="102.0" y="394.0" width="36.0" height="36.0" rx="2" fill="#b6d5f8"><title>CPU 8 and 1: 71 ns</title></rect>
+<text x="120.0" y="416.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >71</text>
+<rect x="140.0" y="394.0" width="36.0" height="36.0" rx="2" fill="#9dc8f7"><title>CPU 8 and 2: 84 ns</title></rect>
+<text x="158.0" y="416.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >84</text>
+<rect x="178.0" y="394.0" width="36.0" height="36.0" rx="2" fill="#9dc8f7"><title>CPU 8 and 3: 88 ns</title></rect>
+<text x="196.0" y="416.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >88</text>
+<rect x="216.0" y="394.0" width="36.0" height="36.0" rx="2" fill="#b6d5f8"><title>CPU 8 and 4: 71 ns</title></rect>
+<text x="234.0" y="416.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >71</text>
+<rect x="254.0" y="394.0" width="36.0" height="36.0" rx="2" fill="#b6d5f8"><title>CPU 8 and 5: 71 ns</title></rect>
+<text x="272.0" y="416.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >71</text>
+<rect x="292.0" y="394.0" width="36.0" height="36.0" rx="2" fill="#b6d5f8"><title>CPU 8 and 6: 71 ns</title></rect>
+<text x="310.0" y="416.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >71</text>
+<rect x="330.0" y="394.0" width="36.0" height="36.0" rx="2" fill="#9dc8f7"><title>CPU 8 and 7: 78 ns</title></rect>
+<text x="348.0" y="416.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >78</text>
+<rect x="406.0" y="394.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 8 and 9: 108 ns</title></rect>
+<text x="424.0" y="416.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >108</text>
+<rect x="444.0" y="394.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 8 and 10: 107 ns</title></rect>
+<text x="462.0" y="416.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >107</text>
 <rect x="482.0" y="394.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 8 and 11: 106 ns</title></rect>
 <text x="500.0" y="416.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >106</text>
-<rect x="520.0" y="394.0" width="36.0" height="36.0" rx="2" fill="#0e3d7e"><title>CPU 8 and 12: 357 ns</title></rect>
+<rect x="520.0" y="394.0" width="36.0" height="36.0" rx="2" fill="#0f4a96"><title>CPU 8 and 12: 357 ns</title></rect>
 <text x="538.0" y="416.0" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="400" >357</text>
-<rect x="558.0" y="394.0" width="36.0" height="36.0" rx="2" fill="#0e3d7e"><title>CPU 8 and 13: 358 ns</title></rect>
-<text x="576.0" y="416.0" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="400" >358</text>
+<rect x="558.0" y="394.0" width="36.0" height="36.0" rx="2" fill="#0f4a96"><title>CPU 8 and 13: 357 ns</title></rect>
+<text x="576.0" y="416.0" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="400" >357</text>
 <text x="54.0" y="455.0" font-size="12" text-anchor="end" fill="#666666" font-weight="400" >9</text>
 <text x="425.0" y="82.0" font-size="12" text-anchor="middle" fill="#666666" font-weight="400" >9</text>
-<rect x="64.0" y="432.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 9 and 0: 106 ns</title></rect>
-<text x="82.0" y="454.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >106</text>
-<rect x="102.0" y="432.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 9 and 1: 107 ns</title></rect>
-<text x="120.0" y="454.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >107</text>
-<rect x="140.0" y="432.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 9 and 2: 128 ns</title></rect>
-<text x="158.0" y="454.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >128</text>
-<rect x="178.0" y="432.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 9 and 3: 128 ns</title></rect>
-<text x="196.0" y="454.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >128</text>
-<rect x="216.0" y="432.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 9 and 4: 112 ns</title></rect>
-<text x="234.0" y="454.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >112</text>
-<rect x="254.0" y="432.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 9 and 5: 111 ns</title></rect>
-<text x="272.0" y="454.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >111</text>
-<rect x="292.0" y="432.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 9 and 6: 111 ns</title></rect>
-<text x="310.0" y="454.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >111</text>
-<rect x="330.0" y="432.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 9 and 7: 111 ns</title></rect>
-<text x="348.0" y="454.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >111</text>
-<rect x="368.0" y="432.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 9 and 8: 106 ns</title></rect>
-<text x="386.0" y="454.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >106</text>
-<rect x="444.0" y="432.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 9 and 10: 106 ns</title></rect>
-<text x="462.0" y="454.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >106</text>
+<rect x="64.0" y="432.0" width="36.0" height="36.0" rx="2" fill="#b6d5f8"><title>CPU 9 and 0: 71 ns</title></rect>
+<text x="82.0" y="454.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >71</text>
+<rect x="102.0" y="432.0" width="36.0" height="36.0" rx="2" fill="#b6d5f8"><title>CPU 9 and 1: 72 ns</title></rect>
+<text x="120.0" y="454.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >72</text>
+<rect x="140.0" y="432.0" width="36.0" height="36.0" rx="2" fill="#9dc8f7"><title>CPU 9 and 2: 89 ns</title></rect>
+<text x="158.0" y="454.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >89</text>
+<rect x="178.0" y="432.0" width="36.0" height="36.0" rx="2" fill="#9dc8f7"><title>CPU 9 and 3: 89 ns</title></rect>
+<text x="196.0" y="454.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >89</text>
+<rect x="216.0" y="432.0" width="36.0" height="36.0" rx="2" fill="#9dc8f7"><title>CPU 9 and 4: 89 ns</title></rect>
+<text x="234.0" y="454.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >89</text>
+<rect x="254.0" y="432.0" width="36.0" height="36.0" rx="2" fill="#b6d5f8"><title>CPU 9 and 5: 73 ns</title></rect>
+<text x="272.0" y="454.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >73</text>
+<rect x="292.0" y="432.0" width="36.0" height="36.0" rx="2" fill="#b6d5f8"><title>CPU 9 and 6: 74 ns</title></rect>
+<text x="310.0" y="454.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >74</text>
+<rect x="330.0" y="432.0" width="36.0" height="36.0" rx="2" fill="#b6d5f8"><title>CPU 9 and 7: 70 ns</title></rect>
+<text x="348.0" y="454.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >70</text>
+<rect x="368.0" y="432.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 9 and 8: 108 ns</title></rect>
+<text x="386.0" y="454.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >108</text>
+<rect x="444.0" y="432.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 9 and 10: 109 ns</title></rect>
+<text x="462.0" y="454.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >109</text>
 <rect x="482.0" y="432.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 9 and 11: 106 ns</title></rect>
 <text x="500.0" y="454.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >106</text>
-<rect x="520.0" y="432.0" width="36.0" height="36.0" rx="2" fill="#0e3d7e"><title>CPU 9 and 12: 358 ns</title></rect>
-<text x="538.0" y="454.0" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="400" >358</text>
-<rect x="558.0" y="432.0" width="36.0" height="36.0" rx="2" fill="#0e3d7e"><title>CPU 9 and 13: 358 ns</title></rect>
-<text x="576.0" y="454.0" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="400" >358</text>
+<rect x="520.0" y="432.0" width="36.0" height="36.0" rx="2" fill="#0f4a96"><title>CPU 9 and 12: 357 ns</title></rect>
+<text x="538.0" y="454.0" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="400" >357</text>
+<rect x="558.0" y="432.0" width="36.0" height="36.0" rx="2" fill="#0f4a96"><title>CPU 9 and 13: 356 ns</title></rect>
+<text x="576.0" y="454.0" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="400" >356</text>
 <text x="54.0" y="493.0" font-size="12" text-anchor="end" fill="#666666" font-weight="400" >10</text>
 <text x="463.0" y="82.0" font-size="12" text-anchor="middle" fill="#666666" font-weight="400" >10</text>
-<rect x="64.0" y="470.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 10 and 0: 107 ns</title></rect>
-<text x="82.0" y="492.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >107</text>
-<rect x="102.0" y="470.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 10 and 1: 107 ns</title></rect>
-<text x="120.0" y="492.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >107</text>
-<rect x="140.0" y="470.0" width="36.0" height="36.0" rx="2" fill="#6aabf1"><title>CPU 10 and 2: 133 ns</title></rect>
-<text x="158.0" y="492.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >133</text>
-<rect x="178.0" y="470.0" width="36.0" height="36.0" rx="2" fill="#6aabf1"><title>CPU 10 and 3: 137 ns</title></rect>
-<text x="196.0" y="492.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >137</text>
-<rect x="216.0" y="470.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 10 and 4: 111 ns</title></rect>
-<text x="234.0" y="492.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >111</text>
-<rect x="254.0" y="470.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 10 and 5: 111 ns</title></rect>
-<text x="272.0" y="492.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >111</text>
-<rect x="292.0" y="470.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 10 and 6: 111 ns</title></rect>
-<text x="310.0" y="492.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >111</text>
-<rect x="330.0" y="470.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 10 and 7: 111 ns</title></rect>
-<text x="348.0" y="492.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >111</text>
-<rect x="368.0" y="470.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 10 and 8: 106 ns</title></rect>
-<text x="386.0" y="492.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >106</text>
-<rect x="406.0" y="470.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 10 and 9: 106 ns</title></rect>
-<text x="424.0" y="492.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >106</text>
-<rect x="482.0" y="470.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 10 and 11: 106 ns</title></rect>
-<text x="500.0" y="492.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >106</text>
-<rect x="520.0" y="470.0" width="36.0" height="36.0" rx="2" fill="#0e3d7e"><title>CPU 10 and 12: 358 ns</title></rect>
-<text x="538.0" y="492.0" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="400" >358</text>
-<rect x="558.0" y="470.0" width="36.0" height="36.0" rx="2" fill="#0e3d7e"><title>CPU 10 and 13: 362 ns</title></rect>
-<text x="576.0" y="492.0" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="400" >362</text>
+<rect x="64.0" y="470.0" width="36.0" height="36.0" rx="2" fill="#b6d5f8"><title>CPU 10 and 0: 71 ns</title></rect>
+<text x="82.0" y="492.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >71</text>
+<rect x="102.0" y="470.0" width="36.0" height="36.0" rx="2" fill="#b6d5f8"><title>CPU 10 and 1: 71 ns</title></rect>
+<text x="120.0" y="492.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >71</text>
+<rect x="140.0" y="470.0" width="36.0" height="36.0" rx="2" fill="#9dc8f7"><title>CPU 10 and 2: 82 ns</title></rect>
+<text x="158.0" y="492.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >82</text>
+<rect x="178.0" y="470.0" width="36.0" height="36.0" rx="2" fill="#9dc8f7"><title>CPU 10 and 3: 92 ns</title></rect>
+<text x="196.0" y="492.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >92</text>
+<rect x="216.0" y="470.0" width="36.0" height="36.0" rx="2" fill="#b6d5f8"><title>CPU 10 and 4: 72 ns</title></rect>
+<text x="234.0" y="492.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >72</text>
+<rect x="254.0" y="470.0" width="36.0" height="36.0" rx="2" fill="#9dc8f7"><title>CPU 10 and 5: 84 ns</title></rect>
+<text x="272.0" y="492.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >84</text>
+<rect x="292.0" y="470.0" width="36.0" height="36.0" rx="2" fill="#b6d5f8"><title>CPU 10 and 6: 72 ns</title></rect>
+<text x="310.0" y="492.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >72</text>
+<rect x="330.0" y="470.0" width="36.0" height="36.0" rx="2" fill="#b6d5f8"><title>CPU 10 and 7: 72 ns</title></rect>
+<text x="348.0" y="492.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >72</text>
+<rect x="368.0" y="470.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 10 and 8: 107 ns</title></rect>
+<text x="386.0" y="492.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >107</text>
+<rect x="406.0" y="470.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 10 and 9: 109 ns</title></rect>
+<text x="424.0" y="492.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >109</text>
+<rect x="482.0" y="470.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 10 and 11: 116 ns</title></rect>
+<text x="500.0" y="492.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >116</text>
+<rect x="520.0" y="470.0" width="36.0" height="36.0" rx="2" fill="#0f4a96"><title>CPU 10 and 12: 356 ns</title></rect>
+<text x="538.0" y="492.0" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="400" >356</text>
+<rect x="558.0" y="470.0" width="36.0" height="36.0" rx="2" fill="#0f4a96"><title>CPU 10 and 13: 357 ns</title></rect>
+<text x="576.0" y="492.0" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="400" >357</text>
 <text x="54.0" y="531.0" font-size="12" text-anchor="end" fill="#666666" font-weight="400" >11</text>
 <text x="501.0" y="82.0" font-size="12" text-anchor="middle" fill="#666666" font-weight="400" >11</text>
-<rect x="64.0" y="508.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 11 and 0: 106 ns</title></rect>
-<text x="82.0" y="530.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >106</text>
-<rect x="102.0" y="508.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 11 and 1: 108 ns</title></rect>
-<text x="120.0" y="530.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >108</text>
-<rect x="140.0" y="508.0" width="36.0" height="36.0" rx="2" fill="#6aabf1"><title>CPU 11 and 2: 137 ns</title></rect>
-<text x="158.0" y="530.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >137</text>
-<rect x="178.0" y="508.0" width="36.0" height="36.0" rx="2" fill="#6aabf1"><title>CPU 11 and 3: 132 ns</title></rect>
-<text x="196.0" y="530.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >132</text>
-<rect x="216.0" y="508.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 11 and 4: 111 ns</title></rect>
-<text x="234.0" y="530.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >111</text>
-<rect x="254.0" y="508.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 11 and 5: 111 ns</title></rect>
-<text x="272.0" y="530.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >111</text>
-<rect x="292.0" y="508.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 11 and 6: 111 ns</title></rect>
-<text x="310.0" y="530.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >111</text>
-<rect x="330.0" y="508.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 11 and 7: 111 ns</title></rect>
-<text x="348.0" y="530.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >111</text>
+<rect x="64.0" y="508.0" width="36.0" height="36.0" rx="2" fill="#b6d5f8"><title>CPU 11 and 0: 71 ns</title></rect>
+<text x="82.0" y="530.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >71</text>
+<rect x="102.0" y="508.0" width="36.0" height="36.0" rx="2" fill="#b6d5f8"><title>CPU 11 and 1: 71 ns</title></rect>
+<text x="120.0" y="530.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >71</text>
+<rect x="140.0" y="508.0" width="36.0" height="36.0" rx="2" fill="#9dc8f7"><title>CPU 11 and 2: 92 ns</title></rect>
+<text x="158.0" y="530.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >92</text>
+<rect x="178.0" y="508.0" width="36.0" height="36.0" rx="2" fill="#9dc8f7"><title>CPU 11 and 3: 95 ns</title></rect>
+<text x="196.0" y="530.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >95</text>
+<rect x="216.0" y="508.0" width="36.0" height="36.0" rx="2" fill="#b6d5f8"><title>CPU 11 and 4: 72 ns</title></rect>
+<text x="234.0" y="530.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >72</text>
+<rect x="254.0" y="508.0" width="36.0" height="36.0" rx="2" fill="#9dc8f7"><title>CPU 11 and 5: 78 ns</title></rect>
+<text x="272.0" y="530.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >78</text>
+<rect x="292.0" y="508.0" width="36.0" height="36.0" rx="2" fill="#9dc8f7"><title>CPU 11 and 6: 90 ns</title></rect>
+<text x="310.0" y="530.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >90</text>
+<rect x="330.0" y="508.0" width="36.0" height="36.0" rx="2" fill="#b6d5f8"><title>CPU 11 and 7: 71 ns</title></rect>
+<text x="348.0" y="530.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >71</text>
 <rect x="368.0" y="508.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 11 and 8: 106 ns</title></rect>
 <text x="386.0" y="530.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >106</text>
 <rect x="406.0" y="508.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 11 and 9: 106 ns</title></rect>
 <text x="424.0" y="530.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >106</text>
-<rect x="444.0" y="508.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 11 and 10: 106 ns</title></rect>
-<text x="462.0" y="530.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >106</text>
-<rect x="520.0" y="508.0" width="36.0" height="36.0" rx="2" fill="#0e3d7e"><title>CPU 11 and 12: 360 ns</title></rect>
-<text x="538.0" y="530.0" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="400" >360</text>
-<rect x="558.0" y="508.0" width="36.0" height="36.0" rx="2" fill="#0e3d7e"><title>CPU 11 and 13: 361 ns</title></rect>
-<text x="576.0" y="530.0" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="400" >361</text>
+<rect x="444.0" y="508.0" width="36.0" height="36.0" rx="2" fill="#84b9f3"><title>CPU 11 and 10: 116 ns</title></rect>
+<text x="462.0" y="530.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >116</text>
+<rect x="520.0" y="508.0" width="36.0" height="36.0" rx="2" fill="#0f4a96"><title>CPU 11 and 12: 356 ns</title></rect>
+<text x="538.0" y="530.0" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="400" >356</text>
+<rect x="558.0" y="508.0" width="36.0" height="36.0" rx="2" fill="#0f4a96"><title>CPU 11 and 13: 357 ns</title></rect>
+<text x="576.0" y="530.0" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="400" >357</text>
 <text x="54.0" y="569.0" font-size="12" text-anchor="end" fill="#666666" font-weight="400" >12</text>
 <text x="539.0" y="82.0" font-size="12" text-anchor="middle" fill="#666666" font-weight="400" >12</text>
-<rect x="64.0" y="546.0" width="36.0" height="36.0" rx="2" fill="#338ced"><title>CPU 12 and 0: 186 ns</title></rect>
-<text x="82.0" y="568.0" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="400" >186</text>
-<rect x="102.0" y="546.0" width="36.0" height="36.0" rx="2" fill="#519ced"><title>CPU 12 and 1: 182 ns</title></rect>
-<text x="120.0" y="568.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >182</text>
-<rect x="140.0" y="546.0" width="36.0" height="36.0" rx="2" fill="#519ced"><title>CPU 12 and 2: 182 ns</title></rect>
-<text x="158.0" y="568.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >182</text>
-<rect x="178.0" y="546.0" width="36.0" height="36.0" rx="2" fill="#338ced"><title>CPU 12 and 3: 187 ns</title></rect>
-<text x="196.0" y="568.0" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="400" >187</text>
-<rect x="216.0" y="546.0" width="36.0" height="36.0" rx="2" fill="#0e3d7e"><title>CPU 12 and 4: 367 ns</title></rect>
-<text x="234.0" y="568.0" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="400" >367</text>
-<rect x="254.0" y="546.0" width="36.0" height="36.0" rx="2" fill="#0e3d7e"><title>CPU 12 and 5: 358 ns</title></rect>
-<text x="272.0" y="568.0" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="400" >358</text>
-<rect x="292.0" y="546.0" width="36.0" height="36.0" rx="2" fill="#0e3d7e"><title>CPU 12 and 6: 361 ns</title></rect>
-<text x="310.0" y="568.0" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="400" >361</text>
-<rect x="330.0" y="546.0" width="36.0" height="36.0" rx="2" fill="#0e3d7e"><title>CPU 12 and 7: 359 ns</title></rect>
-<text x="348.0" y="568.0" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="400" >359</text>
-<rect x="368.0" y="546.0" width="36.0" height="36.0" rx="2" fill="#0e3d7e"><title>CPU 12 and 8: 357 ns</title></rect>
+<rect x="64.0" y="546.0" width="36.0" height="36.0" rx="2" fill="#519ced"><title>CPU 12 and 0: 182 ns</title></rect>
+<text x="82.0" y="568.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >182</text>
+<rect x="102.0" y="546.0" width="36.0" height="36.0" rx="2" fill="#519ced"><title>CPU 12 and 1: 183 ns</title></rect>
+<text x="120.0" y="568.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >183</text>
+<rect x="140.0" y="546.0" width="36.0" height="36.0" rx="2" fill="#519ced"><title>CPU 12 and 2: 179 ns</title></rect>
+<text x="158.0" y="568.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >179</text>
+<rect x="178.0" y="546.0" width="36.0" height="36.0" rx="2" fill="#519ced"><title>CPU 12 and 3: 177 ns</title></rect>
+<text x="196.0" y="568.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >177</text>
+<rect x="216.0" y="546.0" width="36.0" height="36.0" rx="2" fill="#0f4a96"><title>CPU 12 and 4: 356 ns</title></rect>
+<text x="234.0" y="568.0" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="400" >356</text>
+<rect x="254.0" y="546.0" width="36.0" height="36.0" rx="2" fill="#0f4a96"><title>CPU 12 and 5: 357 ns</title></rect>
+<text x="272.0" y="568.0" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="400" >357</text>
+<rect x="292.0" y="546.0" width="36.0" height="36.0" rx="2" fill="#0f4a96"><title>CPU 12 and 6: 357 ns</title></rect>
+<text x="310.0" y="568.0" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="400" >357</text>
+<rect x="330.0" y="546.0" width="36.0" height="36.0" rx="2" fill="#0f4a96"><title>CPU 12 and 7: 358 ns</title></rect>
+<text x="348.0" y="568.0" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="400" >358</text>
+<rect x="368.0" y="546.0" width="36.0" height="36.0" rx="2" fill="#0f4a96"><title>CPU 12 and 8: 357 ns</title></rect>
 <text x="386.0" y="568.0" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="400" >357</text>
-<rect x="406.0" y="546.0" width="36.0" height="36.0" rx="2" fill="#0e3d7e"><title>CPU 12 and 9: 358 ns</title></rect>
-<text x="424.0" y="568.0" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="400" >358</text>
-<rect x="444.0" y="546.0" width="36.0" height="36.0" rx="2" fill="#0e3d7e"><title>CPU 12 and 10: 358 ns</title></rect>
-<text x="462.0" y="568.0" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="400" >358</text>
-<rect x="482.0" y="546.0" width="36.0" height="36.0" rx="2" fill="#0e3d7e"><title>CPU 12 and 11: 360 ns</title></rect>
-<text x="500.0" y="568.0" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="400" >360</text>
-<rect x="558.0" y="546.0" width="36.0" height="36.0" rx="2" fill="#2370cd"><title>CPU 12 and 13: 258 ns</title></rect>
-<text x="576.0" y="568.0" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="400" >258</text>
+<rect x="406.0" y="546.0" width="36.0" height="36.0" rx="2" fill="#0f4a96"><title>CPU 12 and 9: 357 ns</title></rect>
+<text x="424.0" y="568.0" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="400" >357</text>
+<rect x="444.0" y="546.0" width="36.0" height="36.0" rx="2" fill="#0f4a96"><title>CPU 12 and 10: 356 ns</title></rect>
+<text x="462.0" y="568.0" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="400" >356</text>
+<rect x="482.0" y="546.0" width="36.0" height="36.0" rx="2" fill="#0f4a96"><title>CPU 12 and 11: 356 ns</title></rect>
+<text x="500.0" y="568.0" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="400" >356</text>
+<rect x="558.0" y="546.0" width="36.0" height="36.0" rx="2" fill="#0e3d7e"><title>CPU 12 and 13: 388 ns</title></rect>
+<text x="576.0" y="568.0" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="400" >388</text>
 <text x="54.0" y="607.0" font-size="12" text-anchor="end" fill="#666666" font-weight="400" >13</text>
 <text x="577.0" y="82.0" font-size="12" text-anchor="middle" fill="#666666" font-weight="400" >13</text>
-<rect x="64.0" y="584.0" width="36.0" height="36.0" rx="2" fill="#338ced"><title>CPU 13 and 0: 187 ns</title></rect>
-<text x="82.0" y="606.0" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="400" >187</text>
-<rect x="102.0" y="584.0" width="36.0" height="36.0" rx="2" fill="#519ced"><title>CPU 13 and 1: 183 ns</title></rect>
-<text x="120.0" y="606.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >183</text>
-<rect x="140.0" y="584.0" width="36.0" height="36.0" rx="2" fill="#0e3d7e"><title>CPU 13 and 2: 360 ns</title></rect>
-<text x="158.0" y="606.0" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="400" >360</text>
-<rect x="178.0" y="584.0" width="36.0" height="36.0" rx="2" fill="#519ced"><title>CPU 13 and 3: 182 ns</title></rect>
-<text x="196.0" y="606.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >182</text>
-<rect x="216.0" y="584.0" width="36.0" height="36.0" rx="2" fill="#0e3d7e"><title>CPU 13 and 4: 362 ns</title></rect>
-<text x="234.0" y="606.0" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="400" >362</text>
-<rect x="254.0" y="584.0" width="36.0" height="36.0" rx="2" fill="#0e3d7e"><title>CPU 13 and 5: 362 ns</title></rect>
-<text x="272.0" y="606.0" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="400" >362</text>
-<rect x="292.0" y="584.0" width="36.0" height="36.0" rx="2" fill="#0e3d7e"><title>CPU 13 and 6: 361 ns</title></rect>
-<text x="310.0" y="606.0" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="400" >361</text>
-<rect x="330.0" y="584.0" width="36.0" height="36.0" rx="2" fill="#0e3d7e"><title>CPU 13 and 7: 358 ns</title></rect>
+<rect x="64.0" y="584.0" width="36.0" height="36.0" rx="2" fill="#519ced"><title>CPU 13 and 0: 184 ns</title></rect>
+<text x="82.0" y="606.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >184</text>
+<rect x="102.0" y="584.0" width="36.0" height="36.0" rx="2" fill="#519ced"><title>CPU 13 and 1: 187 ns</title></rect>
+<text x="120.0" y="606.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >187</text>
+<rect x="140.0" y="584.0" width="36.0" height="36.0" rx="2" fill="#519ced"><title>CPU 13 and 2: 179 ns</title></rect>
+<text x="158.0" y="606.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >179</text>
+<rect x="178.0" y="584.0" width="36.0" height="36.0" rx="2" fill="#519ced"><title>CPU 13 and 3: 178 ns</title></rect>
+<text x="196.0" y="606.0" font-size="10.5" text-anchor="middle" fill="#191919" font-weight="400" >178</text>
+<rect x="216.0" y="584.0" width="36.0" height="36.0" rx="2" fill="#0f4a96"><title>CPU 13 and 4: 357 ns</title></rect>
+<text x="234.0" y="606.0" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="400" >357</text>
+<rect x="254.0" y="584.0" width="36.0" height="36.0" rx="2" fill="#0f4a96"><title>CPU 13 and 5: 357 ns</title></rect>
+<text x="272.0" y="606.0" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="400" >357</text>
+<rect x="292.0" y="584.0" width="36.0" height="36.0" rx="2" fill="#0f4a96"><title>CPU 13 and 6: 357 ns</title></rect>
+<text x="310.0" y="606.0" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="400" >357</text>
+<rect x="330.0" y="584.0" width="36.0" height="36.0" rx="2" fill="#0f4a96"><title>CPU 13 and 7: 358 ns</title></rect>
 <text x="348.0" y="606.0" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="400" >358</text>
-<rect x="368.0" y="584.0" width="36.0" height="36.0" rx="2" fill="#0e3d7e"><title>CPU 13 and 8: 358 ns</title></rect>
-<text x="386.0" y="606.0" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="400" >358</text>
-<rect x="406.0" y="584.0" width="36.0" height="36.0" rx="2" fill="#0e3d7e"><title>CPU 13 and 9: 358 ns</title></rect>
-<text x="424.0" y="606.0" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="400" >358</text>
-<rect x="444.0" y="584.0" width="36.0" height="36.0" rx="2" fill="#0e3d7e"><title>CPU 13 and 10: 362 ns</title></rect>
-<text x="462.0" y="606.0" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="400" >362</text>
-<rect x="482.0" y="584.0" width="36.0" height="36.0" rx="2" fill="#0e3d7e"><title>CPU 13 and 11: 361 ns</title></rect>
-<text x="500.0" y="606.0" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="400" >361</text>
-<rect x="520.0" y="584.0" width="36.0" height="36.0" rx="2" fill="#2370cd"><title>CPU 13 and 12: 258 ns</title></rect>
-<text x="538.0" y="606.0" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="400" >258</text></svg>
+<rect x="368.0" y="584.0" width="36.0" height="36.0" rx="2" fill="#0f4a96"><title>CPU 13 and 8: 357 ns</title></rect>
+<text x="386.0" y="606.0" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="400" >357</text>
+<rect x="406.0" y="584.0" width="36.0" height="36.0" rx="2" fill="#0f4a96"><title>CPU 13 and 9: 356 ns</title></rect>
+<text x="424.0" y="606.0" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="400" >356</text>
+<rect x="444.0" y="584.0" width="36.0" height="36.0" rx="2" fill="#0f4a96"><title>CPU 13 and 10: 357 ns</title></rect>
+<text x="462.0" y="606.0" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="400" >357</text>
+<rect x="482.0" y="584.0" width="36.0" height="36.0" rx="2" fill="#0f4a96"><title>CPU 13 and 11: 357 ns</title></rect>
+<text x="500.0" y="606.0" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="400" >357</text>
+<rect x="520.0" y="584.0" width="36.0" height="36.0" rx="2" fill="#0e3d7e"><title>CPU 13 and 12: 388 ns</title></rect>
+<text x="538.0" y="606.0" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="400" >388</text></svg>

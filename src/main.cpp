@@ -138,17 +138,18 @@ static void usage() {
         "  pingpong   cache-line round trip between every pair of CPUs\n"
         "  migrate    cost of the first passes after moving to another CPU\n"
         "  placement  fixed work: floating vs. pinned, idle vs. loaded\n"
+        "  latency    per-operation P50/P99/P99.9/max, same conditions as placement\n"
         "  jitter     interruptions seen by a spinning thread, same conditions\n"
         "  thermal    clock and temperature over time as load is added\n"
         "  selftest   check the bench itself\n\n"
         "  --cpu N         CPU under test (default 0)\n"
         "  --partner N     run the same workload on CPU N at the same time (dcache, icache)\n"
-        "  --reserved L    CPUs kept free of background load, e.g. 2-3 (placement, jitter)\n"
-        "  --cpus L        CPUs to cover (pingpong, migrate targets, placement pins)\n"
+        "  --reserved L    CPUs kept free of background load, e.g. 2-3 (placement, latency, jitter)\n"
+        "  --cpus L        CPUs to cover (pingpong, migrate targets, placement and latency pins)\n"
         "  --seconds N     duration of each phase (jitter, thermal)\n"
-        "  --runs N        repetitions (placement, migrate)\n"
-        "  --rounds N      passes over all conditions (placement, jitter)\n"
-        "  --samples N     samples per point (dcache, icache, pingpong)\n"
+        "  --runs N        repetitions per round (placement, latency, migrate)\n"
+        "  --rounds N      interleaved passes over everything measured (all but thermal)\n"
+        "  --samples N     samples per point and round (dcache, icache, pingpong)\n"
         "  --label S       text for the CSV label column\n", stderr);
 }
 
@@ -156,7 +157,7 @@ int main(int argc, char** argv) {
     const std::map<std::string, int (*)(const Args&)> commands = {
         {"dcache", cmd_dcache},     {"icache", cmd_icache},       {"pingpong", cmd_pingpong},
         {"migrate", cmd_migrate},   {"placement", cmd_placement}, {"jitter", cmd_jitter},
-        {"thermal", cmd_thermal},   {"selftest", cmd_selftest}};
+        {"thermal", cmd_thermal},   {"latency", cmd_latency},     {"selftest", cmd_selftest}};
     if (argc < 2 || !commands.count(argv[1])) { usage(); return 2; }
     try {
         Args a;
