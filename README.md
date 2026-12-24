@@ -60,3 +60,7 @@ Isolated CPUs drop out of the default affinity mask, so the background load stay
 - `results/core-ultra-7-165u/`: raw data behind the article, with system details and a summary
 - `results/core-ultra-7-165u-isolated/`: the same for CPUs 2-3 isolated; the `-cpu0` files are the control on a CPU that wasn't isolated
 - `docs/`: the article and its charts
+
+## License
+
+[MIT](LICENSE)
