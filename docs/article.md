@@ -6,8 +6,8 @@ Every number comes from the test bench in this repository, run on a laptop. A la
 
 **The short version**
 
-- Pinning stops a thread from moving. It does not stop other threads from using its CPU. On a busy machine, a pinned thread lost 11.5% of its time to other work, against 4.4% for a thread left to float. Keeping other work off the core cut that to 0.39%, and isolating the core at boot cut it to 0.21%.
-- Isolation's biggest gain was in the worst case: the longest interruption on a busy machine fell from 3.0 ms to 19 µs.
+- Pinning stops a thread from moving. It does not stop other threads from using its CPU. On a busy machine, a pinned thread typically lost more time to other work than a floating one (medians of 11.5% and 4.4%, though rounds varied widely and overlapped). Keeping other work off the core cut that to 0.39%, and isolating the core at boot cut it to 0.21%.
+- Isolation's biggest gain was in the tail. On a busy machine, the longest interruption fell from 3.0 ms when only pinned to 91 µs with the core reserved, and 19 µs when isolated. Reserved cores saw gaps of about 0.5 ms in other runs.
 - Data that outgrows the L1 data cache costs 3 to 7 times more cycles per load, and the change is a cliff, not a slope.
 - Code that outgrows the L1 instruction cache slows down too, but less sharply.
 - A busy hyperthread sibling halves the L1 cache you can use.
@@ -240,7 +240,7 @@ The bench warms a 32 KiB buffer on CPU 0, moves the thread, and times the first 
 | E-core | 12.1 µs | 2.8 µs | 2.1 µs |
 | Low-power E-core | 77.4 µs | 3.7 µs | 2.9 µs |
 
-Two costs are mixed here. The first pass pays to refill the cache. The later passes are still slow because the new core was idle and its clock hasn't ramped up yet, which is why an identical P-core still takes 1.9 µs on the tenth pass. The first-pass figures are the least repeatable: an earlier run measured 6.6 µs for the other P-core and 50 µs for the low-power core.
+Several costs are mixed here. On a different core, the first pass pays to refill the cache. That can't explain the SMT sibling, which shares the same L1 yet took 3.0 µs against 0.6 µs for staying put, so part of the first-pass cost comes from the move itself. This test can't say which part of the move is responsible. On the other cores, the later passes are still slow because the new core was idle and its clock hasn't ramped up yet, which is why an identical P-core still takes 1.9 µs on the tenth pass. The first-pass figures are the least repeatable: an earlier run measured 6.6 µs for the other P-core and 50 µs for the low-power core.
 
 Moving is cheap in absolute terms: microseconds for an L1-sized working set. With 1 MiB of data, the first pass costs 203 µs on the other P-core instead of 55 µs, and 2.4 ms on a low-power core. A move every second is lost in the noise. Thousands per second, or one in the middle of a latency-critical request, are not.
 
