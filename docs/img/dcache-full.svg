@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" width="760" height="430" role="img" aria-label="The whole hierarchy: L1, L2, L3, memory" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif"><rect width="100%" height="100%" fill="#ffffff"/><text x="20.0" y="30.0" font-size="17" text-anchor="start" fill="#191919" font-weight="600" >The whole hierarchy: L1, L2, L3, memory</text>
+<text x="20.0" y="50.0" font-size="12.5" text-anchor="start" fill="#666666" font-weight="400" >Same pointer chase in nanoseconds, both axes logarithmic. The LP E-cores have no L3.</text>
+<line x1="20.0" y1="72.0" x2="38.0" y2="72.0" stroke="#257de0" stroke-width="3"/>
+<text x="44.0" y="76.0" font-size="12" text-anchor="start" fill="#666666" font-weight="400" >P-core</text>
+<line x1="110.0" y1="72.0" x2="128.0" y2="72.0" stroke="#f47230" stroke-width="3"/>
+<text x="134.0" y="76.0" font-size="12" text-anchor="start" fill="#666666" font-weight="400" >E-core</text>
+<line x1="200.0" y1="72.0" x2="218.0" y2="72.0" stroke="#00b894" stroke-width="3"/>
+<text x="224.0" y="76.0" font-size="12" text-anchor="start" fill="#666666" font-weight="400" >LP E-core</text>
+<line x1="64.0" y1="370.0" x2="735.0" y2="370.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="56.0" y="374.0" font-size="12" text-anchor="end" fill="#666666" font-weight="400" >0.5</text>
+<line x1="64.0" y1="344.2" x2="735.0" y2="344.2" stroke="#e7e7e7" stroke-width="1"/>
+<text x="56.0" y="348.2" font-size="12" text-anchor="end" fill="#666666" font-weight="400" >1</text>
+<line x1="64.0" y1="318.4" x2="735.0" y2="318.4" stroke="#e7e7e7" stroke-width="1"/>
+<text x="56.0" y="322.4" font-size="12" text-anchor="end" fill="#666666" font-weight="400" >2</text>
+<line x1="64.0" y1="292.6" x2="735.0" y2="292.6" stroke="#e7e7e7" stroke-width="1"/>
+<text x="56.0" y="296.6" font-size="12" text-anchor="end" fill="#666666" font-weight="400" >4</text>
+<line x1="64.0" y1="266.8" x2="735.0" y2="266.8" stroke="#e7e7e7" stroke-width="1"/>
+<text x="56.0" y="270.8" font-size="12" text-anchor="end" fill="#666666" font-weight="400" >8</text>
+<line x1="64.0" y1="241.0" x2="735.0" y2="241.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="56.0" y="245.0" font-size="12" text-anchor="end" fill="#666666" font-weight="400" >16</text>
+<line x1="64.0" y1="215.2" x2="735.0" y2="215.2" stroke="#e7e7e7" stroke-width="1"/>
+<text x="56.0" y="219.2" font-size="12" text-anchor="end" fill="#666666" font-weight="400" >32</text>
+<line x1="64.0" y1="189.4" x2="735.0" y2="189.4" stroke="#e7e7e7" stroke-width="1"/>
+<text x="56.0" y="193.4" font-size="12" text-anchor="end" fill="#666666" font-weight="400" >64</text>
+<line x1="64.0" y1="163.6" x2="735.0" y2="163.6" stroke="#e7e7e7" stroke-width="1"/>
+<text x="56.0" y="167.6" font-size="12" text-anchor="end" fill="#666666" font-weight="400" >128</text>
+<line x1="64.0" y1="137.8" x2="735.0" y2="137.8" stroke="#e7e7e7" stroke-width="1"/>
+<text x="56.0" y="141.8" font-size="12" text-anchor="end" fill="#666666" font-weight="400" >256</text>
+<line x1="64.0" y1="112.0" x2="735.0" y2="112.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="56.0" y="116.0" font-size="12" text-anchor="end" fill="#666666" font-weight="400" >512</text>
+<line x1="64.0" y1="370.0" x2="735.0" y2="370.0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="64.0" y="388.0" font-size="12" text-anchor="middle" fill="#666666" font-weight="400" >4 KiB</text>
+<text x="159.9" y="388.0" font-size="12" text-anchor="middle" fill="#666666" font-weight="400" >16 KiB</text>
+<text x="255.7" y="388.0" font-size="12" text-anchor="middle" fill="#666666" font-weight="400" >64 KiB</text>
+<text x="351.6" y="388.0" font-size="12" text-anchor="middle" fill="#666666" font-weight="400" >256 KiB</text>
+<text x="447.4" y="388.0" font-size="12" text-anchor="middle" fill="#666666" font-weight="400" >1 MiB</text>
+<text x="543.3" y="388.0" font-size="12" text-anchor="middle" fill="#666666" font-weight="400" >4 MiB</text>
+<text x="639.1" y="388.0" font-size="12" text-anchor="middle" fill="#666666" font-weight="400" >16 MiB</text>
+<text x="735.0" y="388.0" font-size="12" text-anchor="middle" fill="#666666" font-weight="400" >64 MiB</text>
+<text x="399.5" y="408.0" font-size="12" text-anchor="middle" fill="#666666" font-weight="400" >Working set</text>
+<text x="24.0" y="100.0" font-size="12" text-anchor="start" fill="#666666" font-weight="400" >Nanoseconds per load</text>
+<polyline points="64.0,343.4 111.9,343.4 140.0,343.4 159.9,343.4 175.3,343.4 187.9,343.4 198.6,343.4 207.8,343.4 215.9,343.4 223.2,343.4 229.8,343.4 235.8,343.3 241.4,300.2 246.5,300.2 251.3,300.2 255.7,300.1 263.9,300.1 271.1,300.2 283.8,300.1 303.6,300.2 331.7,300.1 351.6,300.1 379.6,300.1 399.5,300.1 427.5,300.1 447.4,300.1 475.5,300.1 495.4,299.6 523.4,255.0 543.3,252.4 571.3,250.1 591.2,248.9 619.3,229.3 639.1,186.7 667.2,172.9 687.1,165.3 735.0,163.0" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="64.0" cy="343.4" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>P-core, 4 KiB: 1.02</title></circle>
+<circle cx="111.9" cy="343.4" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>P-core, 8 KiB: 1.02</title></circle>
+<circle cx="140.0" cy="343.4" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>P-core, 12 KiB: 1.02</title></circle>
+<circle cx="159.9" cy="343.4" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>P-core, 16 KiB: 1.02</title></circle>
+<circle cx="175.3" cy="343.4" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>P-core, 20 KiB: 1.02</title></circle>
+<circle cx="187.9" cy="343.4" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>P-core, 24 KiB: 1.02</title></circle>
+<circle cx="198.6" cy="343.4" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>P-core, 28 KiB: 1.02</title></circle>
+<circle cx="207.8" cy="343.4" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>P-core, 32 KiB: 1.02</title></circle>
+<circle cx="215.9" cy="343.4" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>P-core, 36 KiB: 1.02</title></circle>
+<circle cx="223.2" cy="343.4" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>P-core, 40 KiB: 1.02</title></circle>
+<circle cx="229.8" cy="343.4" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>P-core, 44 KiB: 1.02</title></circle>
+<circle cx="235.8" cy="343.3" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>P-core, 48 KiB: 1.02</title></circle>
+<circle cx="241.4" cy="300.2" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>P-core, 52 KiB: 3.26</title></circle>
+<circle cx="246.5" cy="300.2" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>P-core, 56 KiB: 3.26</title></circle>
+<circle cx="251.3" cy="300.2" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>P-core, 60 KiB: 3.26</title></circle>
+<circle cx="255.7" cy="300.1" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>P-core, 64 KiB: 3.27</title></circle>
+<circle cx="263.9" cy="300.1" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>P-core, 72 KiB: 3.27</title></circle>
+<circle cx="271.1" cy="300.2" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>P-core, 80 KiB: 3.27</title></circle>
+<circle cx="283.8" cy="300.1" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>P-core, 96 KiB: 3.27</title></circle>
+<circle cx="303.6" cy="300.2" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>P-core, 128 KiB: 3.27</title></circle>
+<circle cx="331.7" cy="300.1" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>P-core, 192 KiB: 3.27</title></circle>
+<circle cx="351.6" cy="300.1" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>P-core, 256 KiB: 3.27</title></circle>
+<circle cx="379.6" cy="300.1" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>P-core, 384 KiB: 3.27</title></circle>
+<circle cx="399.5" cy="300.1" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>P-core, 512 KiB: 3.27</title></circle>
+<circle cx="427.5" cy="300.1" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>P-core, 768 KiB: 3.27</title></circle>
+<circle cx="447.4" cy="300.1" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>P-core, 1 MiB: 3.27</title></circle>
+<circle cx="475.5" cy="300.1" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>P-core, 1.5 MiB: 3.27</title></circle>
+<circle cx="495.4" cy="299.6" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>P-core, 2 MiB: 3.31</title></circle>
+<circle cx="523.4" cy="255.0" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>P-core, 3 MiB: 10.98</title></circle>
+<circle cx="543.3" cy="252.4" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>P-core, 4 MiB: 11.79</title></circle>
+<circle cx="571.3" cy="250.1" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>P-core, 6 MiB: 12.52</title></circle>
+<circle cx="591.2" cy="248.9" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>P-core, 8 MiB: 12.95</title></circle>
+<circle cx="619.3" cy="229.3" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>P-core, 12 MiB: 21.89</title></circle>
+<circle cx="639.1" cy="186.7" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>P-core, 16 MiB: 68.87</title></circle>
+<circle cx="667.2" cy="172.9" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>P-core, 24 MiB: 99.83</title></circle>
+<circle cx="687.1" cy="165.3" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>P-core, 32 MiB: 122.44</title></circle>
+<circle cx="735.0" cy="163.0" r="4" fill="#257de0" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>P-core, 64 MiB: 130.07</title></circle>
+<polyline points="64.0,352.9 111.9,352.9 140.0,352.9 159.9,352.9 175.3,352.9 187.9,352.9 198.6,352.9 207.8,352.7 215.9,283.9 223.2,282.4 229.8,282.3 235.8,282.4 241.4,282.3 246.5,282.3 251.3,282.3 255.7,282.3 263.9,282.3 271.1,282.3 283.8,282.3 303.6,282.3 331.7,282.3 351.6,282.3 379.6,282.3 399.5,282.3 427.5,282.3 447.4,282.3 475.5,282.3 495.4,281.8 523.4,242.8 543.3,242.0 571.3,242.0 591.2,241.9 619.3,205.3 639.1,154.5 667.2,146.9 687.1,141.0 735.0,137.7" fill="none" stroke="#f47230" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="64.0" cy="352.9" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>E-core, 4 KiB: 0.79</title></circle>
+<circle cx="111.9" cy="352.9" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>E-core, 8 KiB: 0.79</title></circle>
+<circle cx="140.0" cy="352.9" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>E-core, 12 KiB: 0.79</title></circle>
+<circle cx="159.9" cy="352.9" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>E-core, 16 KiB: 0.79</title></circle>
+<circle cx="175.3" cy="352.9" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>E-core, 20 KiB: 0.79</title></circle>
+<circle cx="187.9" cy="352.9" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>E-core, 24 KiB: 0.79</title></circle>
+<circle cx="198.6" cy="352.9" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>E-core, 28 KiB: 0.79</title></circle>
+<circle cx="207.8" cy="352.7" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>E-core, 32 KiB: 0.79</title></circle>
+<circle cx="215.9" cy="283.9" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>E-core, 36 KiB: 5.06</title></circle>
+<circle cx="223.2" cy="282.4" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>E-core, 40 KiB: 5.26</title></circle>
+<circle cx="229.8" cy="282.3" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>E-core, 44 KiB: 5.27</title></circle>
+<circle cx="235.8" cy="282.4" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>E-core, 48 KiB: 5.26</title></circle>
+<circle cx="241.4" cy="282.3" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>E-core, 52 KiB: 5.27</title></circle>
+<circle cx="246.5" cy="282.3" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>E-core, 56 KiB: 5.27</title></circle>
+<circle cx="251.3" cy="282.3" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>E-core, 60 KiB: 5.27</title></circle>
+<circle cx="255.7" cy="282.3" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>E-core, 64 KiB: 5.27</title></circle>
+<circle cx="263.9" cy="282.3" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>E-core, 72 KiB: 5.27</title></circle>
+<circle cx="271.1" cy="282.3" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>E-core, 80 KiB: 5.27</title></circle>
+<circle cx="283.8" cy="282.3" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>E-core, 96 KiB: 5.27</title></circle>
+<circle cx="303.6" cy="282.3" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>E-core, 128 KiB: 5.27</title></circle>
+<circle cx="331.7" cy="282.3" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>E-core, 192 KiB: 5.27</title></circle>
+<circle cx="351.6" cy="282.3" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>E-core, 256 KiB: 5.27</title></circle>
+<circle cx="379.6" cy="282.3" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>E-core, 384 KiB: 5.27</title></circle>
+<circle cx="399.5" cy="282.3" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>E-core, 512 KiB: 5.27</title></circle>
+<circle cx="427.5" cy="282.3" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>E-core, 768 KiB: 5.27</title></circle>
+<circle cx="447.4" cy="282.3" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>E-core, 1 MiB: 5.27</title></circle>
+<circle cx="475.5" cy="282.3" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>E-core, 1.5 MiB: 5.27</title></circle>
+<circle cx="495.4" cy="281.8" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>E-core, 2 MiB: 5.35</title></circle>
+<circle cx="523.4" cy="242.8" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>E-core, 3 MiB: 15.23</title></circle>
+<circle cx="543.3" cy="242.0" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>E-core, 4 MiB: 15.58</title></circle>
+<circle cx="571.3" cy="242.0" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>E-core, 6 MiB: 15.59</title></circle>
+<circle cx="591.2" cy="241.9" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>E-core, 8 MiB: 15.60</title></circle>
+<circle cx="619.3" cy="205.3" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>E-core, 12 MiB: 41.79</title></circle>
+<circle cx="639.1" cy="154.5" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>E-core, 16 MiB: 163.46</title></circle>
+<circle cx="667.2" cy="146.9" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>E-core, 24 MiB: 200.55</title></circle>
+<circle cx="687.1" cy="141.0" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>E-core, 32 MiB: 234.88</title></circle>
+<circle cx="735.0" cy="137.7" r="4" fill="#f47230" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>E-core, 64 MiB: 256.49</title></circle>
+<polyline points="64.0,330.8 111.9,330.8 140.0,330.8 159.9,330.8 175.3,330.8 187.9,330.8 198.6,330.8 207.8,330.5 215.9,261.8 223.2,260.3 229.8,260.2 235.8,260.3 241.4,260.2 246.5,260.2 251.3,260.2 255.7,260.2 263.9,260.2 271.1,260.2 283.8,260.2 303.6,260.2 331.7,260.2 351.6,260.2 379.6,260.2 399.5,260.2 427.5,260.2 447.4,260.2 475.5,260.2 495.4,230.1 523.4,147.3 543.3,148.8 571.3,148.3 591.2,147.6 619.3,149.3 639.1,148.0 667.2,149.9 687.1,150.0 735.0,149.4" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="64.0" cy="330.8" r="4" fill="#00b894" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>LP E-core, 4 KiB: 1.43</title></circle>
+<circle cx="111.9" cy="330.8" r="4" fill="#00b894" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>LP E-core, 8 KiB: 1.43</title></circle>
+<circle cx="140.0" cy="330.8" r="4" fill="#00b894" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>LP E-core, 12 KiB: 1.43</title></circle>
+<circle cx="159.9" cy="330.8" r="4" fill="#00b894" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>LP E-core, 16 KiB: 1.43</title></circle>
+<circle cx="175.3" cy="330.8" r="4" fill="#00b894" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>LP E-core, 20 KiB: 1.43</title></circle>
+<circle cx="187.9" cy="330.8" r="4" fill="#00b894" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>LP E-core, 24 KiB: 1.43</title></circle>
+<circle cx="198.6" cy="330.8" r="4" fill="#00b894" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>LP E-core, 28 KiB: 1.43</title></circle>
+<circle cx="207.8" cy="330.5" r="4" fill="#00b894" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>LP E-core, 32 KiB: 1.44</title></circle>
+<circle cx="215.9" cy="261.8" r="4" fill="#00b894" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>LP E-core, 36 KiB: 9.16</title></circle>
+<circle cx="223.2" cy="260.3" r="4" fill="#00b894" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>LP E-core, 40 KiB: 9.52</title></circle>
+<circle cx="229.8" cy="260.2" r="4" fill="#00b894" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>LP E-core, 44 KiB: 9.55</title></circle>
+<circle cx="235.8" cy="260.3" r="4" fill="#00b894" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>LP E-core, 48 KiB: 9.53</title></circle>
+<circle cx="241.4" cy="260.2" r="4" fill="#00b894" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>LP E-core, 52 KiB: 9.55</title></circle>
+<circle cx="246.5" cy="260.2" r="4" fill="#00b894" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>LP E-core, 56 KiB: 9.54</title></circle>
+<circle cx="251.3" cy="260.2" r="4" fill="#00b894" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>LP E-core, 60 KiB: 9.54</title></circle>
+<circle cx="255.7" cy="260.2" r="4" fill="#00b894" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>LP E-core, 64 KiB: 9.54</title></circle>
+<circle cx="263.9" cy="260.2" r="4" fill="#00b894" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>LP E-core, 72 KiB: 9.55</title></circle>
+<circle cx="271.1" cy="260.2" r="4" fill="#00b894" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>LP E-core, 80 KiB: 9.55</title></circle>
+<circle cx="283.8" cy="260.2" r="4" fill="#00b894" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>LP E-core, 96 KiB: 9.55</title></circle>
+<circle cx="303.6" cy="260.2" r="4" fill="#00b894" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>LP E-core, 128 KiB: 9.55</title></circle>
+<circle cx="331.7" cy="260.2" r="4" fill="#00b894" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>LP E-core, 192 KiB: 9.55</title></circle>
+<circle cx="351.6" cy="260.2" r="4" fill="#00b894" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>LP E-core, 256 KiB: 9.55</title></circle>
+<circle cx="379.6" cy="260.2" r="4" fill="#00b894" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>LP E-core, 384 KiB: 9.55</title></circle>
+<circle cx="399.5" cy="260.2" r="4" fill="#00b894" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>LP E-core, 512 KiB: 9.55</title></circle>
+<circle cx="427.5" cy="260.2" r="4" fill="#00b894" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>LP E-core, 768 KiB: 9.55</title></circle>
+<circle cx="447.4" cy="260.2" r="4" fill="#00b894" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>LP E-core, 1 MiB: 9.55</title></circle>
+<circle cx="475.5" cy="260.2" r="4" fill="#00b894" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>LP E-core, 1.5 MiB: 9.55</title></circle>
+<circle cx="495.4" cy="230.1" r="4" fill="#00b894" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>LP E-core, 2 MiB: 21.42</title></circle>
+<circle cx="523.4" cy="147.3" r="4" fill="#00b894" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>LP E-core, 3 MiB: 198.27</title></circle>
+<circle cx="543.3" cy="148.8" r="4" fill="#00b894" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>LP E-core, 4 MiB: 190.41</title></circle>
+<circle cx="571.3" cy="148.3" r="4" fill="#00b894" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>LP E-core, 6 MiB: 193.22</title></circle>
+<circle cx="591.2" cy="147.6" r="4" fill="#00b894" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>LP E-core, 8 MiB: 196.74</title></circle>
+<circle cx="619.3" cy="149.3" r="4" fill="#00b894" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>LP E-core, 12 MiB: 188.03</title></circle>
+<circle cx="639.1" cy="148.0" r="4" fill="#00b894" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>LP E-core, 16 MiB: 194.70</title></circle>
+<circle cx="667.2" cy="149.9" r="4" fill="#00b894" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>LP E-core, 24 MiB: 184.89</title></circle>
+<circle cx="687.1" cy="150.0" r="4" fill="#00b894" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>LP E-core, 32 MiB: 184.49</title></circle>
+<circle cx="735.0" cy="149.4" r="4" fill="#00b894" fill-opacity="1" stroke="#ffffff" stroke-width="1"><title>LP E-core, 64 MiB: 187.23</title></circle></svg>

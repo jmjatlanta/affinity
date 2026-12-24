@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" width="760" height="300" role="img" aria-label="First pass over a 32 KiB buffer after moving to another CPU" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif"><rect width="100%" height="100%" fill="#ffffff"/><text x="20.0" y="30.0" font-size="17" text-anchor="start" fill="#191919" font-weight="600" >First pass over a 32 KiB buffer after moving to another CPU</text>
+<text x="20.0" y="50.0" font-size="12.5" text-anchor="start" fill="#666666" font-weight="400" >Microseconds, median. The buffer was in L1d on CPU 0 before the move.</text>
+<text x="150.0" y="96.0" font-size="12" text-anchor="end" fill="#191919" font-weight="400" >Stay (control)</text>
+<rect x="160.0" y="80.0" width="5.6" height="22.0" rx="3" fill="#257de0"><title>Stay (control): 0.6 us</title></rect>
+<text x="173.6" y="96.0" font-size="12" text-anchor="start" fill="#666666" font-weight="400" >0.6</text>
+<text x="150.0" y="136.0" font-size="12" text-anchor="end" fill="#191919" font-weight="400" >SMT sibling</text>
+<rect x="160.0" y="120.0" width="30.1" height="22.0" rx="3" fill="#257de0"><title>SMT sibling: 3.0 us</title></rect>
+<text x="198.1" y="136.0" font-size="12" text-anchor="start" fill="#666666" font-weight="400" >3.0</text>
+<text x="150.0" y="176.0" font-size="12" text-anchor="end" fill="#191919" font-weight="400" >Other P-core</text>
+<rect x="160.0" y="160.0" width="65.7" height="22.0" rx="3" fill="#257de0"><title>Other P-core: 6.6 us</title></rect>
+<text x="233.7" y="176.0" font-size="12" text-anchor="start" fill="#666666" font-weight="400" >6.6</text>
+<text x="150.0" y="216.0" font-size="12" text-anchor="end" fill="#191919" font-weight="400" >E-core</text>
+<rect x="160.0" y="200.0" width="120.8" height="22.0" rx="3" fill="#257de0"><title>E-core: 12.1 us</title></rect>
+<text x="288.8" y="216.0" font-size="12" text-anchor="start" fill="#666666" font-weight="400" >12.1</text>
+<text x="150.0" y="256.0" font-size="12" text-anchor="end" fill="#191919" font-weight="400" >LP E-core</text>
+<rect x="160.0" y="240.0" width="500.0" height="22.0" rx="3" fill="#257de0"><title>LP E-core: 49.9 us</title></rect>
+<text x="668.0" y="256.0" font-size="12" text-anchor="start" fill="#666666" font-weight="400" >49.9</text>
+<line x1="160.0" y1="72.0" x2="160.0" y2="270.0" stroke="#c2c2c2" stroke-width="1"/></svg>
