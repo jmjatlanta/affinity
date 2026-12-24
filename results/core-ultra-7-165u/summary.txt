@@ -1,0 +1,59 @@
+## Placement (ms)
+condition,p50,p95,max,preemptions,cpu_changes
+idle/floating,15.8,23.4,24.3,42,12
+idle/pinned,15.8,15.9,16.5,24,0
+idle/pinned-cpu4,12.4,12.7,13.5,75,0
+idle/pinned-cpu12,22.5,24.9,28.5,44,0
+busy/floating,23.4,46.3,47.9,516,11
+busy/pinned,24.1,46.8,48.4,635,0
+busy/pinned+reserved,17.2,17.4,19.0,12,0
+
+## Placement, median per round
+idle/floating [15.8, 15.8, 15.8, 15.7, 15.8]
+idle/pinned [15.8, 15.8, 15.8, 15.8, 15.8]
+idle/pinned-cpu4 [12.4, 12.4, 12.4, 12.4, 12.4]
+idle/pinned-cpu12 [22.5, 22.5, 22.5, 22.5, 24.5]
+busy/floating [15.3, 23.1, 23.8, 30.5, 23.7]
+busy/pinned [31.2, 43.6, 24.0, 23.8, 24.0]
+busy/pinned+reserved [17.0, 17.1, 17.2, 17.2, 17.3]
+
+## Jitter, median and worst over rounds
+condition,gaps_per_s,lost_pct,lost_worst,p99_us,max_us,cpu_changes
+idle/floating,1690,0.36,0.68,4.6,714,2
+idle/pinned,1597,0.34,0.41,9.9,665,0
+busy/floating,1628,7.01,19.23,3003.7,3047,8
+busy/pinned,1508,22.17,35.08,3004.8,3552,0
+busy/pinned+reserved,2035,0.43,0.79,5.1,530,0
+
+## Migration, us per pass
+target,kib,pass1,pass2,pass10
+Stay (control),16,0.27,0.27,0.27
+SMT sibling,16,0.71,0.28,0.27
+Other P-core,16,4.73,1.11,0.95
+E-core,16,5.49,0.63,0.58
+LP E-core,16,29.92,0.80,0.74
+Stay (control),32,0.56,0.54,0.53
+SMT sibling,32,3.01,0.53,0.53
+Other P-core,32,6.56,2.18,1.87
+E-core,32,12.06,3.04,2.42
+LP E-core,32,49.92,4.05,3.04
+Stay (control),48,2.09,1.13,1.10
+SMT sibling,48,3.96,1.16,1.09
+Other P-core,48,17.45,4.58,3.85
+E-core,48,24.18,11.03,11.01
+LP E-core,48,70.79,13.01,12.86
+Stay (control),256,13.42,13.66,13.41
+SMT sibling,256,13.78,13.41,13.41
+Other P-core,256,53.50,26.29,27.36
+E-core,256,70.44,28.36,28.33
+LP E-core,256,384.70,39.18,39.13
+Stay (control),1024,53.71,53.63,53.62
+SMT sibling,1024,54.74,53.62,53.62
+Other P-core,1024,196.15,66.92,53.64
+E-core,1024,248.88,86.44,86.42
+LP E-core,1024,1978.98,156.48,156.45
+
+## Thermal: phase, first 3 s GHz, last 15 s GHz, max C, throttle events
+alone,4.89,4.89,83,0
+all CPUs busy,3.31,3.21,103,76933
+alone again,4.79,4.89,100,9809

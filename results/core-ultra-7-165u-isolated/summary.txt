@@ -1,0 +1,57 @@
+J = jitter (gaps per second, % time lost, gap length in us), P = placement (ms).
+Medians over rounds; 'worst' and 'max' are over all rounds.
+
+## Isolated: thread under test on CPU 2
+J idle/floating            gaps   845.0 worst  2687.0 lost 0.1816 worst 0.5591 p50 1.62 p99 11.6 max 549.6 chg 3
+J idle/pinned              gaps  1333.0 worst  1359.0 lost 0.3502 worst 0.3664 p50 2.60 p99 6.0 max 25.9 chg 0
+J busy/floating            gaps  1002.5 worst  2636.0 lost 2.1631 worst 30.0715 p50 2.84 p99 9.6 max 5003.8 chg 10
+J busy/pinned              gaps  1234.5 worst  1297.0 lost 0.2627 worst 0.2788 p50 2.12 p99 3.5 max 15.5 chg 0
+P idle/floating            p50 15.75 p95 15.97 max 17.41 preempt 24 rounds [15.79, 15.75, 14.25, 14.13, 14.19]
+P idle/pinned              p50 15.73 p95 15.88 max 16.23 preempt 1 rounds [15.72, 15.75, 15.73, 15.72, 15.73]
+P idle/pinned-cpu4         p50 12.37 p95 12.80 max 13.25 preempt 9 rounds [12.37, 12.37, 12.37, 12.38, 12.38]
+P idle/pinned-cpu12        p50 22.47 p95 22.51 max 27.48 preempt 20 rounds [22.47, 22.47, 22.48, 22.47, 22.47]
+P busy/floating            p50 14.02 p95 25.88 max 40.70 preempt 89 rounds [13.84, 14.85, 13.87, 15.14, 13.89]
+P busy/pinned              p50 16.98 p95 17.10 max 17.14 preempt 0 rounds [16.9, 16.94, 17.0, 17.03, 17.03]
+
+## Control, same boot: thread under test on CPU 0, not isolated
+J idle/floating            gaps  2142.5 worst  2794.5 lost 0.4983 worst 0.5944 p50 2.12 p99 7.6 max 553.1 chg 4
+J idle/pinned              gaps  2237.5 worst  2296.0 lost 0.5323 worst 0.5523 p50 2.12 p99 7.5 max 561.6 chg 0
+J busy/floating            gaps  2222.5 worst  2709.0 lost 9.0788 worst 18.1302 p50 2.44 p99 3002.7 max 4005.5 chg 9
+J busy/pinned              gaps  2185.9 worst  2534.5 lost 18.3758 worst 28.8176 p50 2.71 p99 3004.6 max 4005.7 chg 0
+J busy/pinned+reserved     gaps  2749.5 worst  2775.5 lost 0.7102 worst 0.7287 p50 2.11 p99 5.7 max 560.3 chg 0
+P idle/floating            p50 15.77 p95 16.32 max 17.12 preempt 29 rounds [15.77, 15.79, 15.8, 15.76, 15.77]
+P idle/pinned              p50 15.77 p95 16.00 max 17.48 preempt 13 rounds [15.79, 15.78, 15.75, 15.77, 15.76]
+P busy/floating            p50 20.16 p95 40.25 max 44.25 preempt 246 rounds [13.87, 20.3, 20.4, 20.36, 13.87]
+P busy/pinned              p50 20.31 p95 40.62 max 42.12 preempt 405 rounds [19.88, 20.31, 20.33, 20.34, 20.38]
+P busy/pinned+reserved     p50 16.47 p95 16.76 max 18.52 preempt 14 rounds [16.42, 16.47, 16.52, 16.48, 16.5]
+
+## Interrupts during jitter [CPU 0, CPU 2, CPU 3, CPU 5]
+(rows with 5 or fewer on both CPU 2 and CPU 3 are left out, unless CPU 0 had over 2,000)
+198: [0, 0, 70, 0] -PCI-MSIX-0000:00:14.3 4-edge iwlwifi:queue_4
+LOC: [68746, 30, 119, 24190] Local timer interrupts
+IWI: [0, 14, 109, 0] IRQ work interrupts
+CAL: [110, 36, 3, 151] Function call interrupts
+TLB: [102, 55, 0, 125] TLB shootdowns
+TRM: [45765, 26999, 26986, 37824] Thermal event interrupts
+
+## Interrupts during placement [CPU 0, CPU 2, CPU 3, CPU 5]
+(rows with 5 or fewer on both CPU 2 and CPU 3 are left out, unless CPU 0 had over 2,000)
+198: [0, 0, 48, 0] -PCI-MSIX-0000:00:14.3 4-edge iwlwifi:queue_4
+LOC: [49703, 5, 58, 10798] Local timer interrupts
+IWI: [0, 3, 86, 0] IRQ work interrupts
+CAL: [85, 13, 0, 123] Function call interrupts
+TLB: [104, 25, 0, 126] TLB shootdowns
+TRM: [15580, 5950, 5943, 15712] Thermal event interrupts
+
+## Interrupts during jitter-cpu0 [CPU 0, CPU 2, CPU 3, CPU 5]
+(rows with 5 or fewer on both CPU 2 and CPU 3 are left out, unless CPU 0 had over 2,000)
+198: [0, 0, 88, 0] -PCI-MSIX-0000:00:14.3 4-edge iwlwifi:queue_4
+LOC: [88921, 4, 92, 36678] Local timer interrupts
+IWI: [0, 3, 160, 0] IRQ work interrupts
+TRM: [86744, 150, 150, 58810] Thermal event interrupts
+
+## CPU 2 interrupts per second, separate diagnostic run (jitter --seconds 4 --rounds 2)
+Sampled once a second; full seconds inside each pinned condition.
+condition     thermal event  package throttle count  local timer  gaps_per_s
+idle/pinned   1267-1345      1265-1346               0-3          1339, 1353
+busy/pinned   1032-1228      1029-1228               0-2          1044, 1178
